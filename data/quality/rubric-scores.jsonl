@@ -117,3 +117,4 @@
 {"scored_at":"2026-11-26T23:45:57.714Z","edition":"skills","date":"2026-11-26","full_name":"Leonxlnx/taste-skill","scores":{"accuracy":4,"specificity":4,"why_now":5,"build_with_it":4,"noise":4,"comment":"All three sections present."},"pass":true}
 {"scored_at":"2026-11-27T23:26:01.283Z","edition":"skills","date":"2026-11-27","full_name":"pingdotgg/t3code","scores":{"accuracy":4,"specificity":4,"why_now":3,"build_with_it":4,"noise":4,"comment":"All three sections present."},"pass":true}
 {"scored_at":"2026-11-28T22:10:26.385Z","edition":"skills","date":"2026-11-28","full_name":"HKUDS/DeepTutor","scores":{"accuracy":4,"specificity":5,"why_now":5,"build_with_it":4,"noise":4,"comment":"All three sections present."},"pass":true}
+{"scored_at":"2026-11-29T22:11:22.032Z","edition":"skills","date":"2026-11-29","full_name":"anthropics/skills","scores":{"accuracy":4,"specificity":5,"why_now":3,"build_with_it":4,"noise":4,"comment":"All three sections present."},"pass":true}
