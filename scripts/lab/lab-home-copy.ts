@@ -26,5 +26,5 @@ export function renderLabHomeDeadOrAliveSpotlightHtml(escapeHtml: (text: string)
   const href = labDeadOrAlivePostPagesHref();
   return `<p class="lab-home-spotlight mb-6 max-w-[42rem] font-sans text-base font-normal leading-relaxed text-stone-900 dark:text-stone-100"><strong>Dead or Alive, December 2026.</strong> ${escapeHtml(
     LAB_DEAD_OR_ALIVE_HOME_COPY,
-  )} <a href="${escapeHtml(href)}" class="text-blue-800 underline underline-offset-2 decoration-blue-800/50 hover:decoration-blue-800 dark:text-blue-400 dark:decoration-blue-400/50 dark:hover:decoration-blue-400">See all 31 projects</a></p>`;
+  )} <a href="${escapeHtml(href)}" data-lab-section="posts" class="text-blue-800 underline underline-offset-2 decoration-blue-800/50 hover:decoration-blue-800 dark:text-blue-400 dark:decoration-blue-400/50 dark:hover:decoration-blue-400">See all 31 projects</a></p>`;
 }

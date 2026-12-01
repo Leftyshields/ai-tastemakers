@@ -49,6 +49,7 @@ describe("Lab home Dead or Alive spotlight", () => {
     expect(leadEnd).toBeGreaterThan(-1);
     expect(spotlightStart).toBeGreaterThan(leadEnd);
     expect(html).toContain(`posts/${LAB_DEAD_OR_ALIVE_POST_SLUG}.html`);
+    expect(html).toContain('data-lab-section="posts"');
     expect(html).not.toContain("LAB_POST_URL");
     expect(labDeadOrAlivePostPublishedUrl("https://leftyshields.github.io/ai-tastemakers")).toBe(
       "https://leftyshields.github.io/ai-tastemakers/lab/posts/dead-or-alive-december-2026.html",
