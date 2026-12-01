@@ -54,7 +54,7 @@ describe("Lab dashboard UX copy", () => {
     expect(panel).toContain("Next up");
     expect(panel).toContain("Last result");
     expect(panel).toContain("Write up");
-    const summary = buildControlPanelSummary(pub.experiments);
+    const summary = buildControlPanelSummary(pub.experiments, "2026-10-19");
     expect(summary.testing).toBeNull();
     expect(summary.next_up?.label.length).toBeGreaterThan(0);
     expect(summary.last_result?.id).toBe("EXP-20260913-humanizer-polish-skills");

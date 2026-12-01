@@ -112,17 +112,38 @@ export function buildTimelineGroups(
   return buildTimelineModel(entries, statuses, asOfIsoDate);
 }
 
+/** Planned rows still open on the Lab home calendar as of this date (end date in the past is omitted). */
+export function isLabHomeOpenPlanned(
+  exp: LabExperimentSource,
+  asOfIsoDate: string,
+): boolean {
+  if (exp.status !== "planned" || !exp.start) return false;
+  if (exp.end && exp.end < asOfIsoDate) return false;
+  return true;
+}
+
+/** Running rows still inside their window on the Lab home calendar as of this date. */
+export function isLabHomeActiveRunning(
+  exp: LabExperimentSource,
+  asOfIsoDate: string,
+): boolean {
+  if (exp.status !== "running") return false;
+  if (exp.end && exp.end < asOfIsoDate) return false;
+  return true;
+}
+
 export function buildControlPanelSummary(
   all: LabExperimentSource[],
+  asOfIsoDate: string = new Date().toISOString().slice(0, 10),
 ): PublicControlPanelSummary {
-  const running = all.find((e) => e.status === "running");
+  const running = all.find((e) => isLabHomeActiveRunning(e, asOfIsoDate));
   const testing =
     running?.short_hypothesis?.trim()
       ? { hypothesis: sanitizeVisibleCopy(running.short_hypothesis.trim()) }
       : null;
 
   const planned = all
-    .filter((e) => e.status === "planned" && e.start)
+    .filter((e) => isLabHomeOpenPlanned(e, asOfIsoDate))
     .sort((a, b) => (a.start ?? "").localeCompare(b.start ?? ""));
   const next = planned[0];
   const next_up =
@@ -167,7 +188,7 @@ export function buildLabPublicFile(
   const status = loadExperimentStatus(repoRoot);
 
   const all = attachFirstSeenToExperiments(repoRoot, source.experiments);
-  const running = all.find((e) => e.status === "running");
+  const running = all.find((e) => isLabHomeActiveRunning(e, asOfIsoDate));
 
   let control: PublicControlPanelRunning | null = null;
   if (running) {
@@ -211,7 +232,9 @@ export function buildLabPublicFile(
   }
 
   const backlog: PublicBacklogItem[] = all
-    .filter((e) => e.status === "planned" && e.id !== "POLICY-DIGEST-UI-FREEZE")
+    .filter(
+      (e) => isLabHomeOpenPlanned(e, asOfIsoDate) && e.id !== "POLICY-DIGEST-UI-FREEZE",
+    )
     .map((e) => ({
       id: e.id,
       label: e.label,
@@ -245,7 +268,7 @@ export function buildLabPublicFile(
 
   const timeline = buildTimelineModel(all, ["running", "done", "planned"], asOfIsoDate);
 
-  const summary = buildControlPanelSummary(all);
+  const summary = buildControlPanelSummary(all, asOfIsoDate);
 
   return {
     schema_version: 2,
