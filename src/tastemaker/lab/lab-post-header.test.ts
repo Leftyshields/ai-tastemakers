@@ -169,12 +169,12 @@ describe("lab post header E1", () => {
     expect(html).not.toContain(LAB_POST_EXPERIMENT_PLAN_LINK_LABEL);
   });
 
-  it("running caveman post shows Lab tested split chip with repo link", () => {
+  it("planned posts show In the Lab pill and experiment plan link, not a repo (caveman)", () => {
     const linkCtx = defaultLabLinkContext(1, {}, "2026-08-01");
     const caveman = loadExperimentsFile(repoRoot).experiments.find(
       (e) => e.id === "EXP-20260913-caveman-compress-skills",
     )!;
-    expect(labPostHeaderChipMode(caveman)).toBe("run_with_source");
+    expect(labPostHeaderChipMode(caveman)).toBe("planned");
     expect(caveman.sourceRepo?.trim()).toBeTruthy();
     const md = fs.readFileSync(
       path.join(repoRoot, "briefings/lab/posts/EXP-20260913-caveman-compress-skills.md"),
@@ -190,11 +190,14 @@ describe("lab post header E1", () => {
       repoRoot,
       escape: (t) => t,
     });
-    expect(html).toMatch(/lab-post-split-chip__pill[\s\S]*Lab tested/);
-    expect(html).not.toContain(LAB_POST_EXPERIMENT_PLAN_LINK_LABEL);
-    expect(html).toContain("digest-lab-badge-blurb");
-    expect(html).not.toContain("lab-post-panel__planned-explainer");
-    expect(html).toContain("juliusbrussee/caveman");
+    expect(html).toMatch(/lab-post-split-chip__pill[\s\S]*In the Lab/);
+    expect(html).toContain(LAB_POST_EXPERIMENT_PLAN_LINK_LABEL);
+    expect(html).toContain(labPostExperimentPlanHref(caveman.id));
+    expect(html).not.toContain("digest-lab-badge-blurb");
+    expect(html).toContain("lab-post-panel__planned-explainer");
+    expect(html).toContain(LAB_POST_PLANNED_CHIP_EXPLAINER);
+    expect(html).not.toContain("github.com");
+    expect(html).not.toContain("juliusbrussee/caveman");
   });
 
   it("run-without-source posts show plain ai-tastemakers repo link only (web enrich)", () => {

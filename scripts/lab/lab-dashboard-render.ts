@@ -176,7 +176,11 @@ export function buildTimelineModel(
 
   const doneBeforeWindow = dated.filter((e) => e.status === "done" && e.end! < rangeStart);
   const doneInWindow = dated.filter((e) => e.status === "done" && e.end! >= rangeStart);
-  const active = dated.filter((e) => e.status === "running" || e.status === "planned");
+  const active = dated.filter(
+    (e) =>
+      (e.status === "running" || e.status === "planned") &&
+      (!e.end || e.end! >= asOfIsoDate),
+  );
 
   let fullRangeStart = rangeStart;
   for (const e of doneBeforeWindow) {
@@ -247,13 +251,15 @@ export function buildTimelineModel(
     }
   }
 
-  const runningEntry = dated.find((e) => e.status === "running");
+  const runningEntry = dated.find(
+    (e) => e.status === "running" && (!e.end || e.end >= asOfIsoDate),
+  );
   const runningItem = runningEntry ? buildItem(runningEntry, "experiment") : null;
   const doneItems = doneInWindow
     .sort((a, b) => b.end!.localeCompare(a.end!) || a.id.localeCompare(b.id))
     .map((e) => buildItem(e, "experiment"));
   const plannedItems = dated
-    .filter((e) => e.status === "planned")
+    .filter((e) => e.status === "planned" && (!e.end || e.end >= asOfIsoDate))
     .sort((a, b) => a.start!.localeCompare(b.start!) || a.id.localeCompare(b.id))
     .map((e) => buildItem(e, "experiment"));
   const items: PublicTimelineItem[] = [];

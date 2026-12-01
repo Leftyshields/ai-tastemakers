@@ -1,5 +1,4 @@
 import { describe, it, expect } from "vitest";
-import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -8,6 +7,8 @@ import {
   renderLabHomeDeadOrAliveSpotlightHtml,
 } from "../../../scripts/lab/lab-home-copy.js";
 import { buildLabPublicFile, renderLabDashboardHtml } from "../../../scripts/lab/build-lab-public.js";
+import { labNavHtml, labSitePaths, pageShell } from "../../../scripts/edition-pages.js";
+import { seoPage } from "../../../scripts/seo-copy.js";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 
@@ -24,13 +25,25 @@ describe("Lab home Dead or Alive spotlight", () => {
     expect(html).toContain("29 of 31 are still shipping");
   });
 
-  it("built lab index places spotlight after the hero lead", () => {
-    const indexPath = path.join(repoRoot, "site/lab/index.html");
-    if (!fs.existsSync(indexPath)) {
-      expect(fs.existsSync(indexPath), "run npm run build:pages").toBe(true);
-      return;
-    }
-    const html = fs.readFileSync(indexPath, "utf8");
+  it("pageShell places spotlight immediately after the hero lead", () => {
+    const copy = seoPage("lab_index");
+    const spotlight = renderLabHomeDeadOrAliveSpotlightHtml(escapeHtml);
+    const html = pageShell(
+      copy.title ?? "Lab",
+      labNavHtml("home", escapeHtml),
+      labSitePaths(),
+      { name: "Tastemakers Lab", tagline: "Lab subtitle fixture" },
+      copy.description,
+      escapeHtml,
+      {
+        labLayout: true,
+        labHomePage: true,
+        documentH1: copy.h1,
+        documentH1Visible: true,
+        documentH1Lead: copy.lead,
+        labHomeAfterLeadHtml: spotlight,
+      },
+    );
     const leadEnd = html.indexOf("</p>", html.indexOf('class="lab-home-lead"'));
     const spotlightStart = html.indexOf("lab-home-spotlight");
     expect(leadEnd).toBeGreaterThan(-1);
@@ -42,13 +55,15 @@ describe("Lab home Dead or Alive spotlight", () => {
     );
   });
 
-  it("lab home no longer shows stale Caveman Next up line", () => {
+  it("lab home omits stale Caveman Next up and Planned gantt after window end", () => {
     const pub = buildLabPublicFile(repoRoot, "2026-12-01");
+    expect(pub.control_panel.running).toBeNull();
     expect(pub.control_panel.summary.next_up?.label).not.toBe("Shorter enrichment context");
     const dashboard = renderLabDashboardHtml(pub, escapeHtml, { asOfIsoDate: "2026-12-01" });
     expect(dashboard).not.toContain("Shorter enrichment context, Oct 25, 2026");
-    const caveman = pub.experiments.find((e) => e.id === "EXP-20260913-caveman-compress-skills");
-    expect(caveman?.status).toBe("running");
+    expect(pub.experiments.find((e) => e.id === "EXP-20260913-caveman-compress-skills")?.status).toBe(
+      "planned",
+    );
     const plannedRow = dashboard.match(
       /lab-exp-EXP-20260913-caveman-compress-skills[\s\S]*?lab-gantt-bar-planned/,
     );
