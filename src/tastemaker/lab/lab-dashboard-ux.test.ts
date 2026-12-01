@@ -39,7 +39,8 @@ describe("Lab dashboard UX copy", () => {
     };
     const html = renderLabDashboardHtml(pub, escapeHtml, { asOfIsoDate: "2026-10-19" });
     const panel = html.match(/id="lab-control-panel"[\s\S]*?<\/section>/)?.[0] ?? "";
-    expect(panel).toContain("No experiment is running on the public Lab calendar right now.");
+    expect(panel).toContain("Shorter enrichment context");
+    expect(panel).not.toContain("No experiment is running on the public Lab calendar right now.");
     expect(panel).toContain("Last result");
     expect(panel).toContain("Less AI sounding briefs");
     expect(panel).not.toContain("Do not gate on PostHog CTR");
@@ -55,8 +56,8 @@ describe("Lab dashboard UX copy", () => {
     expect(panel).toContain("Last result");
     expect(panel).toContain("Write up");
     const summary = buildControlPanelSummary(pub.experiments);
-    expect(summary.testing).toBeNull();
-    expect(summary.next_up?.label.length).toBeGreaterThan(0);
+    expect(summary.testing).not.toBeNull();
+    expect(summary.next_up?.label).not.toBe("Shorter enrichment context");
     expect(summary.last_result?.id).toBe("EXP-20260913-humanizer-polish-skills");
   });
 
@@ -115,7 +116,7 @@ describe("Lab dashboard UX copy", () => {
   it("UX6 round 3 mobile backlog field labels", () => {
     const pub = buildLabPublicFile(repoRoot, "2026-10-19");
     const html = renderLabDashboardHtml(pub, escapeHtml, { asOfIsoDate: "2026-10-19" });
-    expect(html).toContain("Oct 25, 2026");
+    expect(html).toContain("Nov 22, 2026");
     expect(html).toContain("Less AI sounding briefs");
     expect(html).not.toContain("Depends on Less AI sounding briefs");
   });
@@ -150,10 +151,10 @@ describe("Lab dashboard UX copy", () => {
     expect(backlog).toContain("Less AI sounding briefs");
     const firstRow = backlog.match(/<tr class="lab-data-row">[\s\S]*?<\/tr>/)?.[0] ?? "";
     expect(firstRow).not.toContain("EXP-20260715");
-    const caveman = pub.backlog.find((b) => b.id === "EXP-20260913-caveman-compress-skills");
-    expect(caveman).toBeTruthy();
-    const deps = formatBacklogDependsOn(caveman!.depends_on, pub.experiments);
-    expect(deps.plain).toContain("Less AI sounding briefs");
+    const whynow = pub.backlog.find((b) => b.id === "EXP-20260913-whynow-memory-skills");
+    expect(whynow).toBeTruthy();
+    const deps = formatBacklogDependsOn(whynow!.depends_on, pub.experiments);
+    expect(deps.plain).toContain("Shorter enrichment context");
   });
 
   it("UX14 Show all toggle when collapsed history exists", () => {

@@ -40,9 +40,7 @@ describe("Lab UX44 digest learned section", () => {
     const ponytail = model.adopted.find((c) => c.id === "adopted-EXP-20260802-ponytail-narration-skills");
     expect(firecrawl?.evidence.some((e) => e.includes("firecrawl"))).toBe(true);
     expect(ponytail?.evidence.some((e) => e.includes("ponytail"))).toBe(true);
-    const caveman = model.queued.find((c) => c.id === "queued-EXP-20260913-caveman-compress-skills");
     const whynow = model.queued.find((c) => c.id === "queued-EXP-20260913-whynow-memory-skills");
-    expect(caveman).toBeDefined();
     expect(whynow).toBeDefined();
     expect(model.roleGrowth).not.toBeNull();
   });

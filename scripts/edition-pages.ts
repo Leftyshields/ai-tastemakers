@@ -22,7 +22,10 @@ import {
   sanitizeLabVisibleHtml,
 } from "./lab/lab-format.js";
 import { LAB_FOOTER_ABOUT_LABEL, labPublishFooterHtml } from "./lab/lab-dashboard-copy.js";
-import { LAB_HOME_HEADER_TAGLINE } from "./lab/lab-home-copy.js";
+import {
+  LAB_HOME_HEADER_TAGLINE,
+  renderLabHomeDeadOrAliveSpotlightHtml,
+} from "./lab/lab-home-copy.js";
 import {
   applyLabIntroVonRestorff,
   renderLabLoopAboutBlockHtml,
@@ -956,6 +959,7 @@ export function pageShell(
     documentH1Lead?: string;
     /** Lab index: hide header site title/subtitle so main h1 + lead are the only hero. */
     labHomePage?: boolean;
+    labHomeAfterLeadHtml?: string;
     labFallbackSection?: LabLinkSection;
     labPostShell?: boolean;
     metaRefresh?: string;
@@ -1028,11 +1032,12 @@ export function pageShell(
   const documentH1Lead = options?.documentH1Lead
     ? `<p class="lab-home-lead">${escapeHtml(options.documentH1Lead)}</p>`
     : "";
+  const labHomeAfterLead = options?.labHomeAfterLeadHtml?.trim() ?? "";
   const hideLabHomeSiteBrand = labHomePage;
   const headerClass = labHomePage
     ? "lab-home-header mb-4 border-b border-stone-200 pb-4 dark:border-stone-700"
     : "mb-8 border-b border-stone-200 pb-6 dark:border-stone-700";
-  const pageBodyInner = `${documentH1}${documentH1Lead}${labBody}`;
+  const pageBodyInner = `${documentH1}${documentH1Lead}${labHomeAfterLead}${labBody}`;
   const mainHtml = labLayout
     ? `<main class="lab-main">${pageBodyInner}</main>`
     : options?.notFoundPage
@@ -2599,6 +2604,7 @@ export async function buildLabSite(
         documentH1: labIndexCopy.h1,
         documentH1Visible: true,
         documentH1Lead: labIndexCopy.lead,
+        labHomeAfterLeadHtml: renderLabHomeDeadOrAliveSpotlightHtml(escapeHtml),
         labHomePage: true,
         outboundRewrite: labOutbound,
       },

@@ -260,7 +260,7 @@
       "depends_on": [
         "EXP-20260913-humanizer-polish-skills"
       ],
-      "status": "planned",
+      "status": "running",
       "experiment_key": "EXP-20260913-caveman-compress-skills",
       "posthog_flag": null,
       "note": "DIGEST_ENRICH_COMPRESS; PR #33 draft.",

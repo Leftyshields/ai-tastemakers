@@ -20,9 +20,10 @@ describe("buildLabPublicFile", () => {
     expect(pub.experiments.some((e) => e.status === "planned")).toBe(true);
   });
 
-  it("includes last result when no experiment is running", () => {
-    const pub = buildLabPublicFile(repoRoot, "2026-10-19");
-    expect(pub.control_panel.running).toBeNull();
+  it("includes running caveman on the control panel after treatment starts", () => {
+    const pub = buildLabPublicFile(repoRoot, "2026-12-01");
+    expect(pub.control_panel.running?.id).toBe("EXP-20260913-caveman-compress-skills");
+    expect(pub.control_panel.summary.next_up?.label).not.toBe("Shorter enrichment context");
     expect(pub.control_panel.summary.last_result?.id).toBe("EXP-20260913-humanizer-polish-skills");
     expect(pub.control_panel.summary.last_result?.verdict).toBe("ship");
   });
