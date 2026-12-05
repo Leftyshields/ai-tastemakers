@@ -3,7 +3,7 @@
   "id": "EXP-20260913-whynow-memory-skills",
   "title": "Fresher Why-now on repeats",
   "reader_summary": "When a Skills repo repeats, remember what we already said so Why-now does not remix the same hook.",
-  "outcome_line": "Baseline measured 2026-11-22 to 2026-12-05. Treatment has not started; start date to be confirmed.",
+  "outcome_line": "Baseline measured Nov 22 to Dec 5, 2026. The change has not started yet, and its start date is not set.",
   "how_we_measure": "Primary: Why-now uniqueness for repeat repos (lexical overlap with prior Skills briefs) and why-now rubric score. Complements soft-dedup (ranking) with narration memory.",
   "reader_glossary": [
     {
