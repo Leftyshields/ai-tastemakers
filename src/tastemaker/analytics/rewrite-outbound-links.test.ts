@@ -62,3 +62,33 @@ describe("rewriteOutboundLinksInPlainText", () => {
     expect(out).not.toContain("https://github.com/acme/demo");
   });
 });
+
+describe("rewriteOutboundLinksInPlainText punctuation and reader proxies", () => {
+  it("strips a trailing backtick from a normal URL and does not track r.jina.ai", () => {
+    const registry = new OutboundDestRegistry();
+    const out = rewriteOutboundLinksInPlainText(
+      "Fetch pages with `https://r.jina.ai/` and see https://docs.example.com/x`.",
+      ctx(registry),
+    );
+    expect(out).not.toContain("%60");
+    expect(out).not.toMatch(/dest=https%3A%2F%2Fr\.jina\.ai/i);
+    expect(out).toContain("https://r.jina.ai/");
+    expect(registry.hasRawDest("https://r.jina.ai/")).toBe(false);
+    expect(registry.hasRawDest("https://r.jina.ai/%60")).toBe(false);
+    expect(out).toContain("/go/?");
+    expect(out).toContain("dest=https%3A%2F%2Fdocs.example.com%2Fx");
+    expect(registry.hasRawDest("https://docs.example.com/x")).toBe(true);
+  });
+
+  it("does not track an r.jina.ai reader-proxy URL even without a trailing backtick", () => {
+    const registry = new OutboundDestRegistry();
+    const out = rewriteOutboundLinksInPlainText(
+      "Prefix a URL with https://r.jina.ai/https://example.com/page",
+      ctx(registry),
+    );
+    expect(out).not.toMatch(/dest=https%3A%2F%2Fr\.jina\.ai/i);
+    expect(out).toContain("https://r.jina.ai/https://example.com/page");
+    expect(registry.hasRawDest("https://r.jina.ai/https://example.com/page")).toBe(false);
+    expect(registry.hasRawDest("https://example.com/page")).toBe(false);
+  });
+});
