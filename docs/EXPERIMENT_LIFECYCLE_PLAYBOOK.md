@@ -54,7 +54,7 @@ Formal experiment windows **resumed 2026-08-02**. Ponytail narration closed 2026
 | 1 | EXP-20260715-soft-dedup-diversity-skills | Skills digest | **complete** (keep; closed 2026-09-26) |
 | 2 | EXP-20260913-humanizer-polish-skills | Both digests | **complete** (keep; closed 2026-10-24) |
 | 3 | EXP-20260913-caveman-compress-skills | Both digests | **baseline** (running 2026-10-25 to 2026-11-07) |
-| 4 | EXP-20260913-whynow-memory-skills | Both digests | **draft** (queued; baseline 2026-11-22) |
+| 4 | EXP-20260913-whynow-memory-skills | Both digests | **baseline** (closed 2026-12-05; treatment not started) |
 | 5 | EXP-20260913-rank-bootstrap-skills | Both digests | **draft** (queued; baseline 2026-12-20) |
 | — | EXP-20260802-ponytail-narration-skills | Skills digest | **complete** (keep) |
 | — | EXP-20260628-web-enrich-skills | Skills digest | **complete** (keep) |
@@ -208,7 +208,7 @@ Requires Firecrawl enrich still on. Distinct from Ponytail (output rules) and Hu
 
 ---
 
-### EXP-20260913-whynow-memory-skills (Why-now cross-digest memory) — **draft / queued #4**
+### EXP-20260913-whynow-memory-skills (Why-now cross-digest memory) — **baseline closed 2026-12-05 / queued #4**
 
 | Window | Dates (PT) |
 |--------|------------|
@@ -225,6 +225,8 @@ Requires Firecrawl enrich still on. Distinct from Ponytail (output rules) and Hu
 Complements soft-dedup (ranking) with narration memory. Inspired by Hermes/ECC agent memory habits.
 
 **Primary metrics:** Why-now uniqueness for repeat repos (lexical overlap with prior briefs); why-now rubric score.
+
+**Export (baseline and treatment, same method):** `npx tsx scripts/lab/export-whynow-metrics.ts --start YYYY-MM-DD --end YYYY-MM-DD --out data/experiments/exports/EXP-20260913-whynow-memory-skills-<window>.csv`, then `npm run experiment -- snapshot …` as in the import steps above. Repeat-repo overlap is the average of each repeat Why-now line's highest word overlap (Jaccard) with the same repo's lines in the previous 7 Skills digests. PostHog rows are optional and added by hand only when pulled from PostHog.
 
 **Lab writeup:** [briefings/lab/posts/EXP-20260913-whynow-memory-skills.md](../briefings/lab/posts/EXP-20260913-whynow-memory-skills.md)
 
