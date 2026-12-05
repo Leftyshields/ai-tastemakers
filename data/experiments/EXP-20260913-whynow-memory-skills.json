@@ -3,7 +3,7 @@
   "id": "EXP-20260913-whynow-memory-skills",
   "title": "Fresher Why-now on repeats",
   "reader_summary": "When a Skills repo repeats, remember what we already said so Why-now does not remix the same hook.",
-  "outcome_line": "Queued #4. Baseline planned 2026-11-22.",
+  "outcome_line": "Baseline measured Nov 22 to Dec 5, 2026. The change has not started yet, and its start date is not set.",
   "how_we_measure": "Primary: Why-now uniqueness for repeat repos (lexical overlap with prior Skills briefs) and why-now rubric score. Complements soft-dedup (ranking) with narration memory.",
   "reader_glossary": [
     {
@@ -13,7 +13,7 @@
   ],
   "hypothesis": "Feeding prior Skills brief Why-now lines for repeat repos reduces repeated hooks and raises Why-now uniqueness without hurting accuracy.",
   "change_summary": "Add DIGEST_WHYNOW_MEMORY=1 and DIGEST_WHYNOW_MEMORY_BRIEFINGS=7 on both the OSS and Skills digest commands.",
-  "status": "draft",
+  "status": "baseline",
   "edition": "both",
   "baseline_window": {
     "start": "2026-11-22",
@@ -29,9 +29,48 @@
       "DIGEST_WHYNOW_MEMORY_BRIEFINGS": "7"
     }
   },
-  "snapshots": [],
+  "snapshots": [
+    {
+      "imported_at": "2026-12-05T16:20:31.162Z",
+      "period": {
+        "start": "2026-11-22",
+        "end": "2026-12-05"
+      },
+      "metrics": {
+        "pageviews_by_path": {
+          "/ai-tastemakers/go/": 12,
+          "/ai-tastemakers/unsubscribe.html": 2,
+          "/ai-tastemakers/": 1,
+          "/ai-tastemakers/briefings/2026-11-29.html": 1,
+          "/ai-tastemakers/weekly/2026-W48.html": 1,
+          "/ai-tastemakers/skills/briefings/2026-11-22.html": 1,
+          "/ai-tastemakers/weekly/2026-W47.html": 1,
+          "/ai-tastemakers/briefings/2026-11-22.html": 1,
+          "/ai-tastemakers/skills/briefings/2026-11-29.html": 1
+        },
+        "outbound_clicks": {
+          "_runs": 26,
+          "_avg_output_tokens": 3377,
+          "_avg_output_words": 997,
+          "_avg_input_tokens": 24418,
+          "_avg_enrich_chars": 1537,
+          "_rubric_pass": 13,
+          "_rubric_runs": 13,
+          "_why_now_avg": 4.31,
+          "_specificity_avg": 4.77,
+          "_estimated_usd_total": 3.221454,
+          "_why_now_repeat_overlap_avg": 0.374,
+          "_why_now_repeat_briefs": 51
+        },
+        "missing_digest_dates": [
+          "2026-12-05"
+        ]
+      },
+      "source": "data/experiments/exports/EXP-20260913-whynow-memory-skills-baseline.csv"
+    }
+  ],
   "shadow_runs": [],
   "verdict": "",
   "keep_change": null,
-  "notes": "Queued #4. Inspired by NousResearch/hermes-agent and affaan-m/ECC appearances on the Skills list. Complements soft-dedup (ranking diversity) with narration memory. Lab post: briefings/lab/posts/EXP-20260913-whynow-memory-skills.md. 2026-09-26: extended to run on both OSS and Skills digests per Brian (id keeps its -skills suffix for continuity)."
+  "notes": "Queued #4. Inspired by NousResearch/hermes-agent and affaan-m/ECC appearances on the Skills list. Complements soft-dedup (ranking diversity) with narration memory. Lab post: briefings/lab/posts/EXP-20260913-whynow-memory-skills.md. 2026-09-26: extended to run on both OSS and Skills digests per Brian (id keeps its -skills suffix for continuity). Baseline snapshot imported 2026-12-05 PT: 26 token-log runs (13 OSS + 13 Skills, 2026-11-22 through 2026-12-04); the 2026-12-05 digest was not committed at import (missing_digest_dates). Token and rubric metrics from data/quality/token-usage.jsonl (rank-1 rubric on Skills runs only). Repeat-repo Why-now overlap: for each Skills Why-now line in the window whose repo appeared in the previous 7 Skills digests, the highest Jaccard word overlap with those earlier lines (lowercase words of 3+ letters, small stopword list); averaged over 51 repeat lines (lower is fresher). Method: scripts/lab/export-whynow-metrics.ts, reuse it with the treatment dates. PostHog pageviews pulled live from the PostHog connector on 2026-12-05 about 8:25 AM PT (Dec 5 partial); Skills repo_click count was 0 in the window (12 repo_click, all OSS). DIGEST_ENRICH_COMPRESS stayed on for Skills through this window (Caveman treatment flag, no verdict yet), so keep it unchanged in the treatment window. Frozen export: data/experiments/exports/EXP-20260913-whynow-memory-skills-baseline.csv. Treatment flags DIGEST_WHYNOW_MEMORY and DIGEST_WHYNOW_MEMORY_BRIEFINGS are not enabled anywhere."
 }

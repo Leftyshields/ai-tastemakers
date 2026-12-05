@@ -155,6 +155,11 @@
     _rubric_runs: "Rank-1 rubric runs",
     _why_now_avg: "Why-now avg (1–5)",
     _specificity_avg: "Specificity avg (1–5)",
+    _avg_input_tokens: "Avg input tokens / run",
+    _avg_enrich_chars: "Avg background text characters / run",
+    _estimated_usd_total: "Estimated cost, USD (window total)",
+    _why_now_repeat_overlap_avg: "Why-now word overlap on repeat projects (0 to 1, lower is fresher)",
+    _why_now_repeat_briefs: "Repeat-project Why-now lines compared",
   };
 
   function tokenMetricsTable(raw) {
