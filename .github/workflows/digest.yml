@@ -131,6 +131,11 @@ jobs:
           if [[ ! "${{ steps.gate.outputs.date }}" < "2026-11-08" ]]; then
             export DIGEST_ENRICH_COMPRESS=1
           fi
+          # EXP-20260913-whynow-memory-skills: Why-now memory 2026-12-06 through 2026-12-19 PT (baseline through 2026-12-05).
+          if [[ ! "${{ steps.gate.outputs.date }}" < "2026-12-06" && "${{ steps.gate.outputs.date }}" < "2026-12-20" ]]; then
+            export DIGEST_WHYNOW_MEMORY=1
+            export DIGEST_WHYNOW_MEMORY_BRIEFINGS=7
+          fi
           # EXP-20260913-humanizer-polish-skills — complete (keep); humanizer polish on both editions
           export DIGEST_HUMANIZER_POLISH=1
           # Kept soft dedup (EXP-20260715) and Ponytail narration (EXP-20260802) apply to both editions.

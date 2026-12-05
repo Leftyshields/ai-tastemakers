@@ -22,4 +22,4 @@ EXP-20260913-rank-bootstrap-skills.md
 lead: Queued, not started, and planned for Dec 20, 2026 to Jan 16, 2027. A tighter star limit should keep giant, already famous projects from crowding the Skills list when there's too little history to rank fairly, and the exact limit is still to be set.
 
 EXP-20260913-whynow-memory-skills.md
-lead: Queued, not started, and planned for Nov 22 to Dec 19, 2026. Showing the writer its past "Why now" lines should give returning projects a fresh angle instead of the same old line.
+lead: Started Dec 6, 2026, and runs through Dec 19, 2026. Showing the writer its past "Why now" lines should give returning projects a fresh angle instead of the same old line.
