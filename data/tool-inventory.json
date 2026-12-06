@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:07:19.354Z",
+  "generated_at": "2026-12-06T22:24:31.972Z",
   "scan_sources": [
     "briefings/2026-06-07/digest.json",
     "briefings/2026-06-08/digest.json",
@@ -178,6 +178,13 @@
     "briefings/2026-11-27/digest.json",
     "briefings/2026-11-28/digest.json",
     "briefings/2026-11-29/digest.json",
+    "briefings/2026-11-30/digest.json",
+    "briefings/2026-12-01/digest.json",
+    "briefings/2026-12-02/digest.json",
+    "briefings/2026-12-03/digest.json",
+    "briefings/2026-12-04/digest.json",
+    "briefings/2026-12-05/digest.json",
+    "briefings/2026-12-06/digest.json",
     "briefings/monthly/2026-06/monthly_review.json",
     "briefings/monthly/2026-07/monthly_review.json",
     "briefings/monthly/2026-08/monthly_review.json",
@@ -360,6 +367,13 @@
     "briefings/skills/2026-11-27/digest.json",
     "briefings/skills/2026-11-28/digest.json",
     "briefings/skills/2026-11-29/digest.json",
+    "briefings/skills/2026-11-30/digest.json",
+    "briefings/skills/2026-12-01/digest.json",
+    "briefings/skills/2026-12-02/digest.json",
+    "briefings/skills/2026-12-03/digest.json",
+    "briefings/skills/2026-12-04/digest.json",
+    "briefings/skills/2026-12-05/digest.json",
+    "briefings/skills/2026-12-06/digest.json",
     "briefings/weekly/2026-W24/weekly_review.json",
     "briefings/weekly/2026-W25/weekly_review.json",
     "briefings/weekly/2026-W27/weekly_review.json",
@@ -382,7 +396,8 @@
     "briefings/weekly/2026-W45/weekly_review.json",
     "briefings/weekly/2026-W46/weekly_review.json",
     "briefings/weekly/2026-W47/weekly_review.json",
-    "briefings/weekly/2026-W48/weekly_review.json"
+    "briefings/weekly/2026-W48/weekly_review.json",
+    "briefings/weekly/2026-W49/weekly_review.json"
   ],
   "entries": [
     {
@@ -445,9 +460,9 @@
         "editorial-quality",
         "multi-source-search"
       ],
-      "appearance_count": 158,
+      "appearance_count": 159,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-02"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -476,9 +491,9 @@
       "pipeline_roles": [
         "cross-run-memory"
       ],
-      "appearance_count": 157,
+      "appearance_count": 158,
       "first_seen": "2026-06-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-06",
       "recommendation": "queued",
       "notes": "Waiting list inspiration for EXP-20260913-whynow-memory-skills (baseline 2026-11-22) — cross-digest Why-now memory habit."
     },
@@ -524,35 +539,6 @@
       "last_seen": "2026-10-20",
       "recommendation": "watch",
       "notes": "RTK+Caveman compression stack; Caveman habit queued separately."
-    },
-    {
-      "full_name": "affaan-m/ECC",
-      "html_url": "https://github.com/affaan-m/ECC",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "mcp",
-        "memory"
-      ],
-      "pipeline_roles": [
-        "agent-tooling",
-        "cross-run-memory",
-        "editorial-quality"
-      ],
-      "appearance_count": 117,
-      "first_seen": "2026-06-14",
-      "last_seen": "2026-11-22",
-      "recommendation": "queued",
-      "notes": "Same Why-now memory experiment (memory/instincts habit); do not install ECC."
     },
     {
       "full_name": "morluto/rea",
@@ -604,9 +590,9 @@
       "pipeline_roles": [
         "agent-tooling"
       ],
-      "appearance_count": 117,
+      "appearance_count": 132,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "stablyai/orca",
@@ -645,9 +631,38 @@
       "pipeline_roles": [
         "editorial-quality"
       ],
-      "appearance_count": 115,
+      "appearance_count": 123,
       "first_seen": "2026-06-28",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "html_url": "https://github.com/affaan-m/ECC",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "capability_tags": [
+        "agent-skill",
+        "mcp",
+        "memory"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "cross-run-memory",
+        "editorial-quality"
+      ],
+      "appearance_count": 120,
+      "first_seen": "2026-06-14",
+      "last_seen": "2026-12-06",
+      "recommendation": "queued",
+      "notes": "Same Why-now memory experiment (memory/instincts habit); do not install ECC."
     },
     {
       "full_name": "Leonxlnx/taste-skill",
@@ -681,9 +696,9 @@
       "pipeline_roles": [
         "editorial-quality"
       ],
-      "appearance_count": 95,
+      "appearance_count": 96,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "Graphify-Labs/graphify",
@@ -718,9 +733,9 @@
         "agent-tooling",
         "editorial-quality"
       ],
-      "appearance_count": 88,
+      "appearance_count": 89,
       "first_seen": "2026-07-08",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-06",
       "recommendation": "adopted",
       "notes": "Habit borrowed into Ponytail experiment (README-first ordered context); tool not installed."
     },
@@ -789,9 +804,9 @@
         "context-enrichment",
         "multi-source-search"
       ],
-      "appearance_count": 63,
+      "appearance_count": 64,
       "first_seen": "2026-06-14",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "recommendation": "adopted",
       "notes": "Already adopted — Skills enrich provider in production. Deep scrape: README + /releases + /discussions via DIGEST_ENRICH_WEB_DEEP=1."
     },
@@ -816,9 +831,9 @@
       "pipeline_roles": [
         "editorial-quality"
       ],
-      "appearance_count": 63,
+      "appearance_count": 64,
       "first_seen": "2026-06-08",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "recommendation": "queued",
       "notes": "Waiting list: EXP-20260913-caveman-compress-skills (baseline 2026-10-25). Compress enrich context before narrate."
     },
@@ -860,9 +875,9 @@
         "agent-tooling",
         "editorial-quality"
       ],
-      "appearance_count": 61,
+      "appearance_count": 62,
       "first_seen": "2026-06-14",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-11-30"
     },
     {
       "full_name": "addyosmani/agent-skills",
@@ -926,6 +941,27 @@
       "last_seen": "2026-10-01"
     },
     {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 55,
+      "first_seen": "2026-10-13",
+      "last_seen": "2026-12-06"
+    },
+    {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "topics": [
@@ -955,30 +991,9 @@
       "pipeline_roles": [
         "editorial-quality"
       ],
-      "appearance_count": 54,
+      "appearance_count": 55,
       "first_seen": "2026-06-29",
-      "last_seen": "2026-11-24"
-    },
-    {
-      "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "topics": [
-        "ai-agents",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin",
-        "free-model",
-        "llm",
-        "model-provider",
-        "openai-compatible"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 52,
-      "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-04"
     },
     {
       "full_name": "bojieli/ai-agent-book",
@@ -1009,6 +1024,64 @@
       "appearance_count": 47,
       "first_seen": "2026-07-18",
       "last_seen": "2026-11-22"
+    },
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "capability_tags": [
+        "agent-skill",
+        "analytics",
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "editorial-quality",
+        "usage-measurement"
+      ],
+      "appearance_count": 41,
+      "first_seen": "2026-06-14",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "pingdotgg/t3code",
+      "html_url": "https://github.com/pingdotgg/t3code",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 41,
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "rohitg00/ai-engineering-from-scratch",
@@ -1046,6 +1119,36 @@
       "appearance_count": 40,
       "first_seen": "2026-06-07",
       "last_seen": "2026-11-28"
+    },
+    {
+      "full_name": "blader/humanizer",
+      "html_url": "https://github.com/blader/humanizer",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "writing-tools"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 37,
+      "first_seen": "2026-08-05",
+      "last_seen": "2026-12-04",
+      "recommendation": "queued",
+      "notes": "Waiting list: EXP-20260913-humanizer-polish-skills (baseline 2026-09-27). Borrow polish habit; do not install skill."
     },
     {
       "full_name": "asgeirtj/system_prompts_leaks",
@@ -1087,36 +1190,6 @@
       "appearance_count": 36,
       "first_seen": "2026-06-22",
       "last_seen": "2026-11-28"
-    },
-    {
-      "full_name": "blader/humanizer",
-      "html_url": "https://github.com/blader/humanizer",
-      "topics": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "cursor",
-        "humanize-ai-text",
-        "humanizer",
-        "llm",
-        "prompt-engineering",
-        "writing-tools"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 36,
-      "first_seen": "2026-08-05",
-      "last_seen": "2026-11-23",
-      "recommendation": "queued",
-      "notes": "Waiting list: EXP-20260913-humanizer-polish-skills (baseline 2026-09-27). Borrow polish habit; do not install skill."
     },
     {
       "full_name": "guillaumemeyer/watermarks-remover",
@@ -1183,9 +1256,9 @@
         "agent-tooling",
         "editorial-quality"
       ],
-      "appearance_count": 34,
+      "appearance_count": 35,
       "first_seen": "2026-06-08",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     {
       "full_name": "K-Dense-AI/scientific-agent-skills",
@@ -1218,29 +1291,43 @@
         "editorial-quality",
         "multi-source-search"
       ],
-      "appearance_count": 34,
+      "appearance_count": 35,
       "first_seen": "2026-08-28",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "mvanhorn/last30days-skill",
       "html_url": "https://github.com/mvanhorn/last30days-skill",
       "topics": [
+        "agent-skills",
         "ai-prompts",
         "ai-skill",
+        "artificial-intelligence",
+        "automation",
         "bluesky",
+        "bot",
         "claude",
         "claude-code",
         "clawhub",
+        "command-line",
+        "data-science",
         "deep-research",
+        "dsh",
+        "dsh-plugin",
+        "golang",
         "hackernews",
         "instagram",
+        "llms",
+        "nlp",
         "openclaw",
+        "osint",
         "polymarket",
+        "python3",
         "recency",
         "reddit",
         "research",
         "social-media",
+        "terminal",
         "tiktok",
         "trends",
         "twitter",
@@ -1258,9 +1345,9 @@
         "multi-source-search",
         "usage-measurement"
       ],
-      "appearance_count": 34,
+      "appearance_count": 35,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-22"
+      "last_seen": "2026-12-01"
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -1293,9 +1380,73 @@
       "pipeline_roles": [
         "agent-tooling"
       ],
-      "appearance_count": 32,
+      "appearance_count": 33,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-11-15"
+      "last_seen": "2026-11-30"
+    },
+    {
+      "full_name": "citrolabs/ego-lite",
+      "html_url": "https://github.com/citrolabs/ego-lite",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "automation",
+        "browser",
+        "browser-automation",
+        "claude-code",
+        "codex",
+        "hermes-agent",
+        "skills",
+        "skills-sh"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 32,
+      "first_seen": "2026-07-25",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "topics": [],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 32,
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "harry0703/MoneyPrinterTurbo",
+      "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "topics": [
+        "ai-video-generator",
+        "content-creation",
+        "ffmpeg",
+        "instagram-reels",
+        "llm",
+        "python",
+        "short-video",
+        "subtitles",
+        "text-to-speech",
+        "tiktok",
+        "video-automation",
+        "video-workflow",
+        "workflow-automation",
+        "youtube-shorts"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 30,
+      "first_seen": "2026-08-02",
+      "last_seen": "2026-12-01"
     },
     {
       "full_name": "headroomlabs-ai/headroom",
@@ -1338,45 +1489,6 @@
       "last_seen": "2026-10-25"
     },
     {
-      "full_name": "mattpocock/skills",
-      "html_url": "https://github.com/mattpocock/skills",
-      "topics": [],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 30,
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-11-22"
-    },
-    {
-      "full_name": "citrolabs/ego-lite",
-      "html_url": "https://github.com/citrolabs/ego-lite",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "automation",
-        "browser",
-        "browser-automation",
-        "claude-code",
-        "codex",
-        "hermes-agent",
-        "skills",
-        "skills-sh"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 29,
-      "first_seen": "2026-07-25",
-      "last_seen": "2026-11-22"
-    },
-    {
       "full_name": "D4Vinci/Scrapling",
       "html_url": "https://github.com/D4Vinci/Scrapling",
       "topics": [
@@ -1417,42 +1529,17 @@
       "last_seen": "2026-11-29"
     },
     {
-      "full_name": "harry0703/MoneyPrinterTurbo",
-      "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "full_name": "cathrynlavery/diagram-design",
+      "html_url": "https://github.com/cathrynlavery/diagram-design",
       "topics": [
-        "ai-video-generator",
-        "content-creation",
-        "ffmpeg",
-        "instagram-reels",
-        "llm",
-        "python",
-        "short-video",
-        "subtitles",
-        "text-to-speech",
-        "tiktok",
-        "video-automation",
-        "video-workflow",
-        "workflow-automation",
-        "youtube-shorts"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 29,
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-29"
-    },
-    {
-      "full_name": "pingdotgg/t3code",
-      "html_url": "https://github.com/pingdotgg/t3code",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
+        "agent-skills",
         "claude-code",
-        "code",
-        "vibe-coding"
+        "codex",
+        "data-visualization",
+        "diagrams",
+        "drawio",
+        "mermaid",
+        "svg"
       ],
       "capability_tags": [
         "agent-skill"
@@ -1460,9 +1547,9 @@
       "pipeline_roles": [
         "editorial-quality"
       ],
-      "appearance_count": 29,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-29"
+      "appearance_count": 28,
+      "first_seen": "2026-08-23",
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "chopratejas/headroom",
@@ -1507,27 +1594,22 @@
       "last_seen": "2026-06-21"
     },
     {
-      "full_name": "cathrynlavery/diagram-design",
-      "html_url": "https://github.com/cathrynlavery/diagram-design",
+      "full_name": "microsoft/markitdown",
+      "html_url": "https://github.com/microsoft/markitdown",
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "data-visualization",
-        "diagrams",
-        "drawio",
-        "mermaid",
-        "svg"
+        "autogen",
+        "autogen-extension",
+        "langchain",
+        "markdown",
+        "microsoft-office",
+        "openai",
+        "pdf"
       ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 27,
-      "first_seen": "2026-08-23",
-      "last_seen": "2026-11-18"
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 28,
+      "first_seen": "2026-06-14",
+      "last_seen": "2026-12-04"
     },
     {
       "full_name": "elder-plinius/CL4R1T4S",
@@ -1565,55 +1647,6 @@
       "last_seen": "2026-11-15"
     },
     {
-      "full_name": "microsoft/markitdown",
-      "html_url": "https://github.com/microsoft/markitdown",
-      "topics": [
-        "autogen",
-        "autogen-extension",
-        "langchain",
-        "markdown",
-        "microsoft-office",
-        "openai",
-        "pdf"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 27,
-      "first_seen": "2026-06-14",
-      "last_seen": "2026-11-19"
-    },
-    {
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 26,
-      "first_seen": "2026-06-14",
-      "last_seen": "2026-11-29"
-    },
-    {
       "full_name": "Imbad0202/academic-research-skills",
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
       "topics": [
@@ -1632,9 +1665,9 @@
       "pipeline_roles": [
         "editorial-quality"
       ],
-      "appearance_count": 25,
+      "appearance_count": 26,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-15"
+      "last_seen": "2026-11-30"
     },
     {
       "full_name": "MadsLorentzen/ai-job-search",
@@ -1697,6 +1730,96 @@
       "appearance_count": 23,
       "first_seen": "2026-06-08",
       "last_seen": "2026-11-14"
+    },
+    {
+      "full_name": "thedotmack/claude-mem",
+      "html_url": "https://github.com/thedotmack/claude-mem",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb",
+        "claude",
+        "claude-agent-sdk",
+        "claude-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "embeddings",
+        "long-term-memory",
+        "mem0",
+        "memory-engine",
+        "openmemory",
+        "rag",
+        "sqlite",
+        "supermemory"
+      ],
+      "capability_tags": [
+        "agent-skill",
+        "compression",
+        "memory"
+      ],
+      "pipeline_roles": [
+        "compaction",
+        "cross-run-memory",
+        "editorial-quality",
+        "token-optimization"
+      ],
+      "appearance_count": 22,
+      "first_seen": "2026-09-18",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 21,
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "full_name": "Gathin23/cleanyourtv",
+      "html_url": "https://github.com/Gathin23/cleanyourtv",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "fire-tv",
+        "google-tv",
+        "launcher",
+        "privacy",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "vibe-coding",
+        "xiaomi"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 21,
+      "first_seen": "2026-10-20",
+      "last_seen": "2026-12-04"
     },
     {
       "full_name": "iOfficeAI/OfficeCLI",
@@ -1797,28 +1920,6 @@
       "last_seen": "2026-10-13"
     },
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 20,
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-11-22"
-    },
-    {
       "full_name": "freestylefly/awesome-gpt-image-2",
       "html_url": "https://github.com/freestylefly/awesome-gpt-image-2",
       "topics": [
@@ -1840,32 +1941,63 @@
       "last_seen": "2026-09-27"
     },
     {
-      "full_name": "Gathin23/cleanyourtv",
-      "html_url": "https://github.com/Gathin23/cleanyourtv",
+      "full_name": "herdrdev/herdr",
+      "html_url": "https://github.com/herdrdev/herdr",
       "topics": [
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "apple-tv",
-        "bloatware-removal",
+        "agent",
+        "agent-orchestration",
+        "ai",
+        "ai-agents",
         "claude-code",
-        "debloat",
-        "fire-tv",
-        "google-tv",
-        "launcher",
-        "privacy",
-        "smart-tv",
-        "sony-bravia",
-        "tcl",
-        "vibe-coding",
-        "xiaomi"
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "devtools",
+        "multiplexer",
+        "rust",
+        "terminal",
+        "terminal-multiplexer",
+        "terminal-ui",
+        "tmux",
+        "tui",
+        "workspace-manager"
       ],
-      "capability_tags": [],
-      "pipeline_roles": [],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
       "appearance_count": 20,
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-11-19"
+      "first_seen": "2026-08-04",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "full_name": "hugohe3/ppt-master",
+      "html_url": "https://github.com/hugohe3/ppt-master",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation",
+        "ppt",
+        "pptx",
+        "presentation",
+        "slide",
+        "slides"
+      ],
+      "capability_tags": [
+        "compression"
+      ],
+      "pipeline_roles": [
+        "compaction",
+        "token-optimization"
+      ],
+      "appearance_count": 20,
+      "first_seen": "2026-06-09",
+      "last_seen": "2026-12-02"
     },
     {
       "full_name": "milind-soni/OpenMausBot",
@@ -1928,6 +2060,36 @@
       "last_seen": "2026-07-12"
     },
     {
+      "full_name": "yetone/magpie",
+      "html_url": "https://github.com/yetone/magpie",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
+        "llm",
+        "llm-gateway",
+        "macos",
+        "windows"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 20,
+      "first_seen": "2026-10-02",
+      "last_seen": "2026-12-06"
+    },
+    {
       "full_name": "ComposioHQ/awesome-claude-skills",
       "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "topics": [
@@ -1960,65 +2122,6 @@
       "appearance_count": 19,
       "first_seen": "2026-07-24",
       "last_seen": "2026-10-04"
-    },
-    {
-      "full_name": "herdrdev/herdr",
-      "html_url": "https://github.com/herdrdev/herdr",
-      "topics": [
-        "agent",
-        "agent-orchestration",
-        "ai",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "devtools",
-        "multiplexer",
-        "rust",
-        "terminal",
-        "terminal-multiplexer",
-        "terminal-ui",
-        "tmux",
-        "tui",
-        "workspace-manager"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 19,
-      "first_seen": "2026-08-04",
-      "last_seen": "2026-11-15"
-    },
-    {
-      "full_name": "hugohe3/ppt-master",
-      "html_url": "https://github.com/hugohe3/ppt-master",
-      "topics": [
-        "ai-agent",
-        "aippt",
-        "office",
-        "powerpoint",
-        "powerpoint-generation",
-        "ppt",
-        "pptx",
-        "presentation",
-        "slide",
-        "slides"
-      ],
-      "capability_tags": [
-        "compression"
-      ],
-      "pipeline_roles": [
-        "compaction",
-        "token-optimization"
-      ],
-      "appearance_count": 19,
-      "first_seen": "2026-06-09",
-      "last_seen": "2026-11-24"
     },
     {
       "full_name": "lidge-jun/opencodex",
@@ -2056,44 +2159,61 @@
       "last_seen": "2026-09-30"
     },
     {
-      "full_name": "thedotmack/claude-mem",
-      "html_url": "https://github.com/thedotmack/claude-mem",
+      "full_name": "TauricResearch/TradingAgents",
+      "html_url": "https://github.com/TauricResearch/TradingAgents",
       "topics": [
-        "ai",
+        "agent",
+        "finance",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "capability_tags": [
+        "eval"
+      ],
+      "pipeline_roles": [
+        "experiment-framework"
+      ],
+      "appearance_count": 19,
+      "first_seen": "2026-08-13",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "coreyhaines31/marketingskills",
+      "html_url": "https://github.com/coreyhaines31/marketingskills",
+      "topics": [
+        "agent-skills",
         "ai-agents",
-        "ai-memory",
-        "anthropic",
-        "artificial-intelligence",
-        "chromadb",
+        "ai-seo",
         "claude",
-        "claude-agent-sdk",
-        "claude-agents",
         "claude-code",
         "claude-code-plugin",
         "claude-skills",
-        "embeddings",
-        "long-term-memory",
-        "mem0",
-        "memory-engine",
-        "openmemory",
-        "rag",
-        "sqlite",
-        "supermemory"
+        "codex",
+        "content-marketing",
+        "conversion-rate-optimization",
+        "copywriting",
+        "cursor",
+        "email-marketing",
+        "generative-engine-optimization",
+        "growth-marketing",
+        "marketing",
+        "marketing-automation",
+        "saas-marketing",
+        "seo",
+        "skill-md"
       ],
       "capability_tags": [
         "agent-skill",
-        "compression",
-        "memory"
+        "mcp"
       ],
       "pipeline_roles": [
-        "compaction",
-        "cross-run-memory",
-        "editorial-quality",
-        "token-optimization"
+        "agent-tooling",
+        "editorial-quality"
       ],
-      "appearance_count": 19,
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-11-22"
+      "appearance_count": 18,
+      "first_seen": "2026-07-15",
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
@@ -2157,43 +2277,6 @@
       "appearance_count": 18,
       "first_seen": "2026-06-21",
       "last_seen": "2026-07-29"
-    },
-    {
-      "full_name": "coreyhaines31/marketingskills",
-      "html_url": "https://github.com/coreyhaines31/marketingskills",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-seo",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "content-marketing",
-        "conversion-rate-optimization",
-        "copywriting",
-        "cursor",
-        "email-marketing",
-        "generative-engine-optimization",
-        "growth-marketing",
-        "marketing",
-        "marketing-automation",
-        "saas-marketing",
-        "seo",
-        "skill-md"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling",
-        "editorial-quality"
-      ],
-      "appearance_count": 17,
-      "first_seen": "2026-07-15",
-      "last_seen": "2026-11-27"
     },
     {
       "full_name": "Donchitos/Claude-Code-Game-Studios",
@@ -2376,27 +2459,6 @@
       "last_seen": "2026-08-02"
     },
     {
-      "full_name": "yetone/magpie",
-      "html_url": "https://github.com/yetone/magpie",
-      "topics": [
-        "claude-code",
-        "codex",
-        "deepseek",
-        "gemini-cli",
-        "llm",
-        "macos"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 17,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-11-22"
-    },
-    {
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "topics": [
@@ -2505,26 +2567,6 @@
       "last_seen": "2026-11-13"
     },
     {
-      "full_name": "TauricResearch/TradingAgents",
-      "html_url": "https://github.com/TauricResearch/TradingAgents",
-      "topics": [
-        "agent",
-        "finance",
-        "llm",
-        "multiagent",
-        "trading"
-      ],
-      "capability_tags": [
-        "eval"
-      ],
-      "pipeline_roles": [
-        "experiment-framework"
-      ],
-      "appearance_count": 16,
-      "first_seen": "2026-08-13",
-      "last_seen": "2026-11-18"
-    },
-    {
       "full_name": "tw93/Pake",
       "html_url": "https://github.com/tw93/Pake",
       "topics": [
@@ -2547,6 +2589,42 @@
       "appearance_count": 16,
       "first_seen": "2026-06-20",
       "last_seen": "2026-06-27"
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "html_url": "https://github.com/BaaRai/ARTEX",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "react",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 15,
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "eternity4719/HowToLiveBetter",
@@ -2595,6 +2673,22 @@
       "last_seen": "2026-09-20"
     },
     {
+      "full_name": "pbakaus/impeccable",
+      "html_url": "https://github.com/pbakaus/impeccable",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 15,
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-12-06"
+    },
+    {
       "full_name": "router-for-me/CLIProxyAPI",
       "html_url": "https://github.com/router-for-me/CLIProxyAPI",
       "topics": [
@@ -2616,6 +2710,42 @@
       "appearance_count": 15,
       "first_seen": "2026-07-14",
       "last_seen": "2026-10-31"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "html_url": "https://github.com/tt-a1i/archify",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "sequence-diagram",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 15,
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "holaboss-ai/holaOS",
@@ -2685,22 +2815,6 @@
       "appearance_count": 14,
       "first_seen": "2026-06-25",
       "last_seen": "2026-10-31"
-    },
-    {
-      "full_name": "pbakaus/impeccable",
-      "html_url": "https://github.com/pbakaus/impeccable",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 14,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-11-21"
     },
     {
       "full_name": "esengine/DeepSeek-Reasonix",
@@ -2850,41 +2964,6 @@
       "appearance_count": 12,
       "first_seen": "2026-09-15",
       "last_seen": "2026-10-09"
-    },
-    {
-      "full_name": "tt-a1i/archify",
-      "html_url": "https://github.com/tt-a1i/archify",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
-        "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
-        "llm",
-        "mermaid",
-        "opencode",
-        "sequence-diagram",
-        "software-architecture",
-        "system-design",
-        "visualization"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 12,
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-11-22"
     },
     {
       "full_name": "vercel-labs/agent-desktop",
@@ -3071,6 +3150,29 @@
       "last_seen": "2026-10-26"
     },
     {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 10,
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-12-05"
+    },
+    {
       "full_name": "every-app/open-seo",
       "html_url": "https://github.com/every-app/open-seo",
       "topics": [
@@ -3097,6 +3199,80 @@
       "appearance_count": 10,
       "first_seen": "2026-07-21",
       "last_seen": "2026-11-12"
+    },
+    {
+      "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
+      "html_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "awesome-list",
+        "bevy",
+        "claude-code",
+        "cline",
+        "codex",
+        "cursor",
+        "game-dev",
+        "game-development",
+        "gamedev",
+        "gemini-cli",
+        "github-copilot",
+        "godot",
+        "kiro",
+        "oh-my-pi",
+        "phaser",
+        "roblox",
+        "skills",
+        "threejs",
+        "unity",
+        "unreal",
+        "windsurf"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 10,
+      "first_seen": "2026-10-22",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
+        "ffmpeg",
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 10,
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "mksglu/context-mode",
@@ -3139,6 +3315,34 @@
       "last_seen": "2026-11-01"
     },
     {
+      "full_name": "NVIDIA/SkillSpector",
+      "html_url": "https://github.com/NVIDIA/SkillSpector",
+      "topics": [
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-security",
+        "claude-code",
+        "mcp",
+        "prompt-injection",
+        "security-scanner",
+        "security-tools",
+        "security-workflow",
+        "supply-chain-security"
+      ],
+      "capability_tags": [
+        "agent-skill",
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "editorial-quality"
+      ],
+      "appearance_count": 10,
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-01"
+    },
+    {
       "full_name": "Ryze-AI-Adgent/open-seo-mcp-skills",
       "html_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
       "topics": [
@@ -3176,82 +3380,30 @@
       "last_seen": "2026-11-15"
     },
     {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "topics": [
-        "browser",
-        "chrome",
-        "chrome-devtools",
-        "debugging",
-        "devtools",
-        "mcp",
-        "mcp-server",
-        "puppeteer"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
-      ],
-      "appearance_count": 9,
-      "first_seen": "2026-10-21",
-      "last_seen": "2026-11-29"
-    },
-    {
-      "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
-      "html_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "full_name": "kajisho5/ffmpeg-skill",
+      "html_url": "https://github.com/kajisho5/ffmpeg-skill",
       "topics": [
         "agent-skills",
         "ai-agents",
-        "antigravity",
-        "awesome-list",
-        "bevy",
+        "audio-processing",
+        "captions",
         "claude-code",
-        "cline",
         "codex",
+        "coding-agent",
         "cursor",
-        "game-dev",
-        "game-development",
-        "gamedev",
-        "gemini-cli",
-        "github-copilot",
-        "godot",
-        "kiro",
-        "oh-my-pi",
-        "phaser",
-        "roblox",
-        "skills",
-        "threejs",
-        "unity",
-        "unreal",
-        "windsurf"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 9,
-      "first_seen": "2026-10-22",
-      "last_seen": "2026-11-22"
-    },
-    {
-      "full_name": "NVIDIA/SkillSpector",
-      "html_url": "https://github.com/NVIDIA/SkillSpector",
-      "topics": [
-        "agent-security",
-        "agent-skills",
-        "agentic-ai",
-        "ai-security",
-        "claude-code",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "loudness-normalization",
         "mcp",
-        "prompt-injection",
-        "security-scanner",
-        "security-tools",
-        "security-workflow",
-        "supply-chain-security"
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "subtitles",
+        "transcoding",
+        "video",
+        "video-editing",
+        "video-processing",
+        "whisper"
       ],
       "capability_tags": [
         "agent-skill",
@@ -3262,8 +3414,22 @@
         "editorial-quality"
       ],
       "appearance_count": 9,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15"
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "Nutlope/hallmark",
+      "html_url": "https://github.com/Nutlope/hallmark",
+      "topics": [],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 9,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-12-01"
     },
     {
       "full_name": "rtk-ai/rtk",
@@ -3511,20 +3677,6 @@
       "last_seen": "2026-10-07"
     },
     {
-      "full_name": "Nutlope/hallmark",
-      "html_url": "https://github.com/Nutlope/hallmark",
-      "topics": [],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 8,
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-11-16"
-    },
-    {
       "full_name": "paperclipai/paperclip",
       "html_url": "https://github.com/paperclipai/paperclip",
       "topics": [
@@ -3600,42 +3752,6 @@
       "appearance_count": 8,
       "first_seen": "2026-09-10",
       "last_seen": "2026-11-01"
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "html_url": "https://github.com/BaaRai/ARTEX",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "react",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
-      ],
-      "appearance_count": 7,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-29"
     },
     {
       "full_name": "cheaper-inference/OmniRoute",
@@ -3767,41 +3883,6 @@
       "last_seen": "2026-11-22"
     },
     {
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "creative-coding",
-        "ffmpeg",
-        "filmmaking",
-        "motion-graphics",
-        "opus-5-5",
-        "prompt-library",
-        "text-to-speech",
-        "threejs",
-        "video-production",
-        "webgl"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 7,
-      "first_seen": "2026-10-17",
-      "last_seen": "2026-11-22"
-    },
-    {
       "full_name": "microsoft/generative-ai-for-beginners",
       "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
       "topics": [
@@ -3830,6 +3911,32 @@
       "appearance_count": 7,
       "first_seen": "2026-08-03",
       "last_seen": "2026-09-19"
+    },
+    {
+      "full_name": "ahujasid/mcp-for-blender",
+      "html_url": "https://github.com/ahujasid/mcp-for-blender",
+      "topics": [
+        "3d-modeling",
+        "ai",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude",
+        "generative-ai",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "python"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 6,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "ConardLi/garden-skills",
@@ -3877,6 +3984,55 @@
       "last_seen": "2026-11-29"
     },
     {
+      "full_name": "emilkowalski/skills",
+      "html_url": "https://github.com/emilkowalski/skills",
+      "topics": [
+        "agent-skills",
+        "animation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-engineering"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 6,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "ethanplusai/sellbird",
+      "html_url": "https://github.com/ethanplusai/sellbird",
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 6,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-06"
+    },
+    {
       "full_name": "FailproofAI/failproofai",
       "html_url": "https://github.com/FailproofAI/failproofai",
       "topics": [
@@ -3910,6 +4066,37 @@
       "appearance_count": 6,
       "first_seen": "2026-09-13",
       "last_seen": "2026-11-08"
+    },
+    {
+      "full_name": "google/elephant-goldfish-model",
+      "html_url": "https://github.com/google/elephant-goldfish-model",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-plugin",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "gemini",
+        "llm",
+        "multi-agent",
+        "prompt-engineering",
+        "spec-driven-development"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 6,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-05"
     },
     {
       "full_name": "HKUDS/CLI-Anything",
@@ -4004,30 +4191,29 @@
       "last_seen": "2026-11-03"
     },
     {
-      "full_name": "kajisho5/ffmpeg-skill",
-      "html_url": "https://github.com/kajisho5/ffmpeg-skill",
+      "full_name": "nexu-io/openmotion",
+      "html_url": "https://github.com/nexu-io/openmotion",
       "topics": [
         "agent-skills",
+        "ai",
         "ai-agents",
-        "audio-processing",
-        "captions",
+        "animation",
         "claude-code",
         "codex",
-        "coding-agent",
-        "cursor",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
         "ffmpeg",
-        "gemini-cli-extension",
-        "loudness-normalization",
+        "generative-ai",
+        "html",
+        "javascript",
+        "local-first",
         "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "subtitles",
-        "transcoding",
-        "video",
+        "motion-graphics",
+        "openmotion",
+        "typescript",
         "video-editing",
-        "video-processing",
-        "whisper"
+        "video-generation"
       ],
       "capability_tags": [
         "agent-skill",
@@ -4038,8 +4224,43 @@
         "editorial-quality"
       ],
       "appearance_count": 6,
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-11-15"
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "obsidianmd/obsidian-skills",
+      "html_url": "https://github.com/obsidianmd/obsidian-skills",
+      "topics": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 6,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "OpenMontageInc/OpenMontage",
@@ -4070,6 +4291,42 @@
       "appearance_count": 6,
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-29"
+    },
+    {
+      "full_name": "qybaihe/bla",
+      "html_url": "https://github.com/qybaihe/bla",
+      "topics": [
+        "adversarial-ai",
+        "ai-security",
+        "android-security",
+        "binary-protection",
+        "claude-code",
+        "codex",
+        "cursor",
+        "electron-security",
+        "gguf",
+        "ghidra",
+        "llm-security",
+        "mcp",
+        "mcp-server",
+        "obfuscation",
+        "python-security",
+        "reverse-engineering",
+        "safetensors",
+        "software-protection",
+        "webassembly"
+      ],
+      "capability_tags": [
+        "agent-skill",
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "editorial-quality"
+      ],
+      "appearance_count": 6,
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "rohitg00/agentmemory",
@@ -4245,37 +4502,6 @@
       "last_seen": "2026-11-28"
     },
     {
-      "full_name": "google/elephant-goldfish-model",
-      "html_url": "https://github.com/google/elephant-goldfish-model",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "codex-plugin",
-        "coding-agents",
-        "context-engineering",
-        "developer-tools",
-        "gemini",
-        "llm",
-        "multi-agent",
-        "prompt-engineering",
-        "spec-driven-development"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 5,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-11-26"
-    },
-    {
       "full_name": "Kilo-Org/kilocode",
       "html_url": "https://github.com/Kilo-Org/kilocode",
       "topics": [
@@ -4297,6 +4523,20 @@
       "appearance_count": 5,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-25"
+    },
+    {
+      "full_name": "msitarzewski/agency-agents",
+      "html_url": "https://github.com/msitarzewski/agency-agents",
+      "topics": [],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 5,
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "p-e-w/heretic",
@@ -4599,6 +4839,23 @@
       "appearance_count": 4,
       "first_seen": "2026-09-22",
       "last_seen": "2026-10-24"
+    },
+    {
+      "full_name": "avelino/awesome-go",
+      "html_url": "https://github.com/avelino/awesome-go",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 4,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-12-04"
     },
     {
       "full_name": "awesome-selfhosted/awesome-selfhosted",
@@ -4945,9 +5202,31 @@
       "last_seen": "2026-10-31"
     },
     {
-      "full_name": "msitarzewski/agency-agents",
-      "html_url": "https://github.com/msitarzewski/agency-agents",
-      "topics": [],
+      "full_name": "nexu-io/open-design",
+      "html_url": "https://github.com/nexu-io/open-design",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design",
+        "coding-agents",
+        "cursor-design",
+        "deepseek",
+        "deepseek-harness",
+        "design-systems",
+        "desktop-app",
+        "desktop-apps",
+        "dsh",
+        "dsh-plugin",
+        "figma-alternative",
+        "hermes-agent",
+        "local-first",
+        "prototyping",
+        "ui-generator",
+        "vibe-coding"
+      ],
       "capability_tags": [
         "agent-skill"
       ],
@@ -4955,8 +5234,8 @@
         "editorial-quality"
       ],
       "appearance_count": 4,
-      "first_seen": "2026-10-07",
-      "last_seen": "2026-11-21"
+      "first_seen": "2026-10-13",
+      "last_seen": "2026-12-01"
     },
     {
       "full_name": "obra/superpowers",
@@ -5113,6 +5392,30 @@
       "last_seen": "2026-11-25"
     },
     {
+      "full_name": "tangency-labs/solidcraft",
+      "html_url": "https://github.com/tangency-labs/solidcraft",
+      "topics": [
+        "3d-modeling",
+        "brep",
+        "cad",
+        "egui",
+        "mcp",
+        "parametric-cad",
+        "rust",
+        "step",
+        "wasm"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 4,
+      "first_seen": "2026-10-20",
+      "last_seen": "2026-12-04"
+    },
+    {
       "full_name": "TencentCloud/Octop",
       "html_url": "https://github.com/TencentCloud/Octop",
       "topics": [
@@ -5135,6 +5438,35 @@
       "appearance_count": 4,
       "first_seen": "2026-09-17",
       "last_seen": "2026-10-23"
+    },
+    {
+      "full_name": "trycua/cua",
+      "html_url": "https://github.com/trycua/cua",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "apple",
+        "computer-use",
+        "computer-use-agent",
+        "containerization",
+        "cua",
+        "desktop-automation",
+        "hacktoberfest",
+        "lume",
+        "macos",
+        "manus",
+        "operator",
+        "swift",
+        "virtualization",
+        "virtualization-framework",
+        "windows",
+        "windows-sandbox"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 4,
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "usestrix/strix",
@@ -5218,6 +5550,53 @@
       "last_seen": "2026-10-27"
     },
     {
+      "full_name": "zhouxiaoka/autoclip",
+      "html_url": "https://github.com/zhouxiaoka/autoclip",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "ai-video",
+        "ai-video-editor",
+        "auto",
+        "auto-highlight",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "highlight",
+        "instagram-reels",
+        "llm",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video",
+        "video-clipping",
+        "video-editing",
+        "video-editing-software",
+        "video-processing",
+        "videos",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 4,
+      "first_seen": "2026-09-26",
+      "last_seen": "2026-12-05"
+    },
+    {
       "full_name": "aaif-goose/goose",
       "html_url": "https://github.com/aaif-goose/goose",
       "topics": [
@@ -5235,32 +5614,6 @@
       "appearance_count": 3,
       "first_seen": "2026-06-08",
       "last_seen": "2026-06-14"
-    },
-    {
-      "full_name": "ahujasid/mcp-for-blender",
-      "html_url": "https://github.com/ahujasid/mcp-for-blender",
-      "topics": [
-        "3d-modeling",
-        "ai",
-        "blender",
-        "blender-addon",
-        "blender-mcp",
-        "claude",
-        "generative-ai",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "python"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-19"
     },
     {
       "full_name": "alibaba/open-code-review",
@@ -5316,23 +5669,6 @@
       "last_seen": "2026-11-22"
     },
     {
-      "full_name": "avelino/awesome-go",
-      "html_url": "https://github.com/avelino/awesome-go",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "go",
-        "golang",
-        "golang-library",
-        "hacktoberfest"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 3,
-      "first_seen": "2026-10-16",
-      "last_seen": "2026-11-19"
-    },
-    {
       "full_name": "ChenLiu-1996/figures4papers",
       "html_url": "https://github.com/ChenLiu-1996/figures4papers",
       "topics": [
@@ -5366,6 +5702,28 @@
       "last_seen": "2026-11-15"
     },
     {
+      "full_name": "CopilotKit/OpenBot",
+      "html_url": "https://github.com/CopilotKit/OpenBot",
+      "topics": [
+        "ag-ui",
+        "agent-governance",
+        "ai-agents",
+        "browser-automation",
+        "copilotkit",
+        "generative-ui",
+        "mcp"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-12-02"
+    },
+    {
       "full_name": "davila7/claude-code-templates",
       "html_url": "https://github.com/davila7/claude-code-templates",
       "topics": [
@@ -5387,15 +5745,15 @@
       "last_seen": "2026-09-27"
     },
     {
-      "full_name": "emilkowalski/skills",
-      "html_url": "https://github.com/emilkowalski/skills",
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "topics": [
         "agent-skills",
-        "animation",
+        "ai-agents",
         "claude-code",
         "codex",
         "cursor",
-        "design-engineering"
+        "formal-verification"
       ],
       "capability_tags": [
         "agent-skill"
@@ -5404,8 +5762,70 @@
         "editorial-quality"
       ],
       "appearance_count": 3,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-22"
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "dickwu/apple-design-skill",
+      "html_url": "https://github.com/dickwu/apple-design-skill",
+      "topics": [
+        "apple-hig",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "electron",
+        "flutter",
+        "liquid-glass",
+        "tauri",
+        "ui-ux"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "full_name": "elie222/rakazo",
+      "html_url": "https://github.com/elie222/rakazo",
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "autonomous-agents",
+        "chatgpt",
+        "claude",
+        "docker",
+        "electron",
+        "exact",
+        "expo",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "hermes-agent",
+        "llm",
+        "mcp",
+        "open-source",
+        "openclaw-alternative",
+        "personal-assistant",
+        "self-hosted",
+        "typescript"
+      ],
+      "capability_tags": [
+        "mcp",
+        "memory"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "cross-run-memory"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-12-02"
     },
     {
       "full_name": "erkamyaman/rust-anything",
@@ -5445,31 +5865,6 @@
       "last_seen": "2026-11-22"
     },
     {
-      "full_name": "ethanplusai/sellbird",
-      "html_url": "https://github.com/ethanplusai/sellbird",
-      "topics": [
-        "ai-agent",
-        "autonomous-agent",
-        "claude",
-        "claude-code",
-        "codex",
-        "cold-email",
-        "email-verification",
-        "harvey",
-        "lead-generation",
-        "outreach",
-        "prospecting",
-        "python",
-        "sales-automation",
-        "sellbird"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 3,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-22"
-    },
-    {
       "full_name": "EverMind-AI/Raven",
       "html_url": "https://github.com/EverMind-AI/Raven",
       "topics": [
@@ -5499,6 +5894,48 @@
       "last_seen": "2026-10-04"
     },
     {
+      "full_name": "Folkbench/folkbench",
+      "html_url": "https://github.com/Folkbench/folkbench",
+      "topics": [
+        "ai",
+        "ai-coding",
+        "aider",
+        "api-gateway",
+        "api-relay",
+        "api-relay-pricing",
+        "benchmark",
+        "benchmarks",
+        "claude",
+        "claude-code",
+        "codex",
+        "data-security",
+        "deepseek",
+        "developer-tools",
+        "folkbench",
+        "gemini",
+        "gemini-cli",
+        "llm",
+        "llm-benchmark",
+        "model-evaluation",
+        "openai-api",
+        "opencode",
+        "reliability",
+        "rust",
+        "tauri"
+      ],
+      "capability_tags": [
+        "agent-skill",
+        "eval"
+      ],
+      "pipeline_roles": [
+        "editorial-quality",
+        "experiment-framework"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-11-30"
+    },
+    {
       "full_name": "github/spec-kit",
       "html_url": "https://github.com/github/spec-kit",
       "topics": [
@@ -5515,6 +5952,20 @@
       "appearance_count": 3,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-27"
+    },
+    {
+      "full_name": "heydamir/unslop",
+      "html_url": "https://github.com/heydamir/unslop",
+      "topics": [],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-05"
     },
     {
       "full_name": "HKUDS/DeepTutor",
@@ -5643,6 +6094,41 @@
       "appearance_count": 3,
       "first_seen": "2026-10-26",
       "last_seen": "2026-11-01"
+    },
+    {
+      "full_name": "JuneYaooo/rea-video",
+      "html_url": "https://github.com/JuneYaooo/rea-video",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "aigc-detection",
+        "claude-code",
+        "codex",
+        "douyin",
+        "ffmpeg",
+        "prompt-engineering",
+        "remotion",
+        "reverse-engineering",
+        "short-video",
+        "shot-detection",
+        "subtitles",
+        "tiktok",
+        "video-analysis",
+        "video-breakdown",
+        "video-editing",
+        "video-generation",
+        "videomd",
+        "vlm"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-05"
     },
     {
       "full_name": "Louis-CFM/coucou",
@@ -5844,79 +6330,6 @@
       "last_seen": "2026-06-14"
     },
     {
-      "full_name": "nexu-io/open-design",
-      "html_url": "https://github.com/nexu-io/open-design",
-      "topics": [
-        "agent-skills",
-        "ai-design",
-        "byok",
-        "claude-code-for-design",
-        "claude-design",
-        "codex-design",
-        "coding-agents",
-        "cursor-design",
-        "deepseek",
-        "deepseek-harness",
-        "design-systems",
-        "desktop-app",
-        "desktop-apps",
-        "dsh",
-        "dsh-plugin",
-        "figma-alternative",
-        "hermes-agent",
-        "local-first",
-        "prototyping",
-        "ui-generator",
-        "vibe-coding"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-10-13",
-      "last_seen": "2026-11-12"
-    },
-    {
-      "full_name": "nexu-io/openmotion",
-      "html_url": "https://github.com/nexu-io/openmotion",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "animation",
-        "claude-code",
-        "codex",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "ffmpeg",
-        "generative-ai",
-        "html",
-        "javascript",
-        "local-first",
-        "mcp",
-        "motion-graphics",
-        "openmotion",
-        "typescript",
-        "video-editing",
-        "video-generation"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling",
-        "editorial-quality"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-22"
-    },
-    {
       "full_name": "nidhinjs/prompt-master",
       "html_url": "https://github.com/nidhinjs/prompt-master",
       "topics": [
@@ -5971,41 +6384,6 @@
       "appearance_count": 3,
       "first_seen": "2026-09-21",
       "last_seen": "2026-09-27"
-    },
-    {
-      "full_name": "obsidianmd/obsidian-skills",
-      "html_url": "https://github.com/obsidianmd/obsidian-skills",
-      "topics": [
-        "agents",
-        "agentskills",
-        "bases",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "codex",
-        "defuddle",
-        "grok-bot",
-        "hermes",
-        "jsoncanvas",
-        "knap",
-        "markdown",
-        "md",
-        "obsidian",
-        "openclaw",
-        "opencode",
-        "skills"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15"
     },
     {
       "full_name": "op7418/guizang-social-card-skill",
@@ -6069,6 +6447,29 @@
       "last_seen": "2026-10-11"
     },
     {
+      "full_name": "patch-gg/pixelfx",
+      "html_url": "https://github.com/patch-gg/pixelfx",
+      "topics": [
+        "agent-skills",
+        "animation",
+        "canvas",
+        "claude-code-plugin",
+        "gamedev",
+        "pixel-art",
+        "sprite-sheet",
+        "vfx"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-02"
+    },
+    {
       "full_name": "QingYunA/answer-me-with-html",
       "html_url": "https://github.com/QingYunA/answer-me-with-html",
       "topics": [
@@ -6095,42 +6496,6 @@
       "appearance_count": 3,
       "first_seen": "2026-10-08",
       "last_seen": "2026-11-10"
-    },
-    {
-      "full_name": "qybaihe/bla",
-      "html_url": "https://github.com/qybaihe/bla",
-      "topics": [
-        "adversarial-ai",
-        "ai-security",
-        "android-security",
-        "binary-protection",
-        "claude-code",
-        "codex",
-        "cursor",
-        "electron-security",
-        "gguf",
-        "ghidra",
-        "llm-security",
-        "mcp",
-        "mcp-server",
-        "obfuscation",
-        "python-security",
-        "reverse-engineering",
-        "safetensors",
-        "software-protection",
-        "webassembly"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling",
-        "editorial-quality"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-11-15"
     },
     {
       "full_name": "rehan-remade/universal-modder",
@@ -6222,30 +6587,6 @@
       "last_seen": "2026-11-03"
     },
     {
-      "full_name": "tangency-labs/solidcraft",
-      "html_url": "https://github.com/tangency-labs/solidcraft",
-      "topics": [
-        "3d-modeling",
-        "brep",
-        "cad",
-        "egui",
-        "mcp",
-        "parametric-cad",
-        "rust",
-        "step",
-        "wasm"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-11-19"
-    },
-    {
       "full_name": "Tencent/LoopForge",
       "html_url": "https://github.com/Tencent/LoopForge",
       "topics": [
@@ -6281,6 +6622,27 @@
       "appearance_count": 3,
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-22"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 3,
+      "first_seen": "2026-10-11",
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "Thysrael/Horizon",
@@ -6418,33 +6780,43 @@
       "last_seen": "2026-09-27"
     },
     {
-      "full_name": "trycua/cua",
-      "html_url": "https://github.com/trycua/cua",
+      "full_name": "unslothai/unsloth",
+      "html_url": "https://github.com/unslothai/unsloth",
       "topics": [
         "agent",
-        "ai-agent",
-        "apple",
-        "computer-use",
-        "computer-use-agent",
-        "containerization",
-        "cua",
-        "desktop-automation",
-        "hacktoberfest",
-        "lume",
-        "macos",
-        "manus",
-        "operator",
-        "swift",
-        "virtualization",
-        "virtualization-framework",
-        "windows",
-        "windows-sandbox"
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "gemma3",
+        "gpt-oss",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
       ],
-      "capability_tags": [],
-      "pipeline_roles": [],
+      "capability_tags": [
+        "agent-skill",
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "editorial-quality"
+      ],
       "appearance_count": 3,
-      "first_seen": "2026-09-19",
-      "last_seen": "2026-10-09"
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "Usagi-org/ai-goofish-monitor",
@@ -6469,6 +6841,20 @@
       "appearance_count": 3,
       "first_seen": "2026-10-09",
       "last_seen": "2026-11-28"
+    },
+    {
+      "full_name": "vercel-labs/skills",
+      "html_url": "https://github.com/vercel-labs/skills",
+      "topics": [],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 3,
+      "first_seen": "2026-10-14",
+      "last_seen": "2026-12-04"
     },
     {
       "full_name": "VoltAgent/awesome-agent-skills",
@@ -6532,53 +6918,6 @@
       ],
       "appearance_count": 3,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29"
-    },
-    {
-      "full_name": "zhouxiaoka/autoclip",
-      "html_url": "https://github.com/zhouxiaoka/autoclip",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "ai-video",
-        "ai-video-editor",
-        "auto",
-        "auto-highlight",
-        "claude-code",
-        "content-repurposing",
-        "desktop-app",
-        "douyin",
-        "highlight",
-        "instagram-reels",
-        "llm",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "open-source",
-        "opusclip-alternative",
-        "podcast",
-        "subtitles",
-        "tiktok",
-        "video",
-        "video-clipping",
-        "video-editing",
-        "video-editing-software",
-        "video-processing",
-        "videos",
-        "whisper",
-        "xiaohongshu",
-        "youtube-shorts"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
-      ],
-      "appearance_count": 3,
-      "first_seen": "2026-09-26",
       "last_seen": "2026-11-29"
     },
     {
@@ -6755,6 +7094,30 @@
       "last_seen": "2026-11-27"
     },
     {
+      "full_name": "backnotprop/plannotator",
+      "html_url": "https://github.com/backnotprop/plannotator",
+      "topics": [
+        "agents",
+        "claude-code",
+        "code-review",
+        "codex",
+        "obsidian",
+        "opencode",
+        "pi-mono",
+        "plan-mode",
+        "skills"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 2,
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-30"
+    },
+    {
       "full_name": "beenuar/AiSOC",
       "html_url": "https://github.com/beenuar/AiSOC",
       "topics": [
@@ -6878,28 +7241,6 @@
       "last_seen": "2026-06-13"
     },
     {
-      "full_name": "CopilotKit/OpenBot",
-      "html_url": "https://github.com/CopilotKit/OpenBot",
-      "topics": [
-        "ag-ui",
-        "agent-governance",
-        "ai-agents",
-        "browser-automation",
-        "copilotkit",
-        "generative-ui",
-        "mcp"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-13"
-    },
-    {
       "full_name": "corsairdev/corsair",
       "html_url": "https://github.com/corsairdev/corsair",
       "topics": [
@@ -6968,28 +7309,39 @@
       "last_seen": "2026-09-15"
     },
     {
-      "full_name": "elie222/rakazo",
-      "html_url": "https://github.com/elie222/rakazo",
+      "full_name": "EL4CTEO/blender-skills",
+      "html_url": "https://github.com/EL4CTEO/blender-skills",
       "topics": [
+        "3d",
+        "agent-skills",
         "ai-agents",
-        "chatgpt",
-        "docker",
-        "electron",
-        "expo",
-        "grok",
-        "llm",
-        "self-hosted",
-        "typescript"
+        "blender",
+        "blender-python",
+        "bpy",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "gemini-cli",
+        "godot",
+        "mcp",
+        "pbr",
+        "rigging",
+        "roblox",
+        "unity",
+        "unreal-engine"
       ],
       "capability_tags": [
-        "memory"
+        "agent-skill",
+        "mcp"
       ],
       "pipeline_roles": [
-        "cross-run-memory"
+        "agent-tooling",
+        "editorial-quality"
       ],
       "appearance_count": 2,
-      "first_seen": "2026-10-17",
-      "last_seen": "2026-11-14"
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "ethanplusai/harvey",
@@ -7035,62 +7387,6 @@
       "last_seen": "2026-10-02"
     },
     {
-      "full_name": "Folkbench/folkbench",
-      "html_url": "https://github.com/Folkbench/folkbench",
-      "topics": [
-        "ai",
-        "ai-coding",
-        "aider",
-        "api-gateway",
-        "api-relay",
-        "api-relay-pricing",
-        "benchmark",
-        "benchmarks",
-        "claude",
-        "claude-code",
-        "codex",
-        "data-security",
-        "deepseek",
-        "developer-tools",
-        "folkbench",
-        "gemini",
-        "gemini-cli",
-        "llm",
-        "llm-benchmark",
-        "model-evaluation",
-        "openai-api",
-        "opencode",
-        "reliability",
-        "rust",
-        "tauri"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "eval"
-      ],
-      "pipeline_roles": [
-        "editorial-quality",
-        "experiment-framework"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-11-29"
-    },
-    {
-      "full_name": "heydamir/unslop",
-      "html_url": "https://github.com/heydamir/unslop",
-      "topics": [],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-20"
-    },
-    {
       "full_name": "janestreet/agent_skills",
       "html_url": "https://github.com/janestreet/agent_skills",
       "topics": [],
@@ -7099,41 +7395,6 @@
       "appearance_count": 2,
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-26"
-    },
-    {
-      "full_name": "JuneYaooo/rea-video",
-      "html_url": "https://github.com/JuneYaooo/rea-video",
-      "topics": [
-        "agent-skills",
-        "ai-video",
-        "aigc-detection",
-        "claude-code",
-        "codex",
-        "douyin",
-        "ffmpeg",
-        "prompt-engineering",
-        "remotion",
-        "reverse-engineering",
-        "short-video",
-        "shot-detection",
-        "subtitles",
-        "tiktok",
-        "video-analysis",
-        "video-breakdown",
-        "video-editing",
-        "video-generation",
-        "videomd",
-        "vlm"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-20"
     },
     {
       "full_name": "kaankiziltug/logo-design-skill",
@@ -7410,6 +7671,41 @@
       "last_seen": "2026-10-17"
     },
     {
+      "full_name": "n8n-io/nod",
+      "html_url": "https://github.com/n8n-io/nod",
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "capability_tags": [
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling"
+      ],
+      "appearance_count": 2,
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-04"
+    },
+    {
       "full_name": "openai/codex-security",
       "html_url": "https://github.com/openai/codex-security",
       "topics": [
@@ -7434,29 +7730,6 @@
       "appearance_count": 2,
       "first_seen": "2026-08-02",
       "last_seen": "2026-11-12"
-    },
-    {
-      "full_name": "patch-gg/pixelfx",
-      "html_url": "https://github.com/patch-gg/pixelfx",
-      "topics": [
-        "agent-skills",
-        "animation",
-        "canvas",
-        "claude-code-plugin",
-        "gamedev",
-        "pixel-art",
-        "sprite-sheet",
-        "vfx"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-17"
     },
     {
       "full_name": "punkpeye/awesome-mcp-servers",
@@ -7603,66 +7876,6 @@
       "last_seen": "2026-10-04"
     },
     {
-      "full_name": "thesysdev/openui",
-      "html_url": "https://github.com/thesysdev/openui",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "capability_tags": [],
-      "pipeline_roles": [],
-      "appearance_count": 2,
-      "first_seen": "2026-10-11",
-      "last_seen": "2026-10-26"
-    },
-    {
-      "full_name": "unslothai/unsloth",
-      "html_url": "https://github.com/unslothai/unsloth",
-      "topics": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "gemma3",
-        "gpt-oss",
-        "image-generation",
-        "llama",
-        "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling",
-        "editorial-quality"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-08-14",
-      "last_seen": "2026-08-19"
-    },
-    {
       "full_name": "vastsa/PI-Desktop",
       "html_url": "https://github.com/vastsa/PI-Desktop",
       "topics": [
@@ -7703,20 +7916,6 @@
       "appearance_count": 2,
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-24"
-    },
-    {
-      "full_name": "vercel-labs/skills",
-      "html_url": "https://github.com/vercel-labs/skills",
-      "topics": [],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 2,
-      "first_seen": "2026-10-14",
-      "last_seen": "2026-11-06"
     },
     {
       "full_name": "wangzan101/Mika",
@@ -8282,30 +8481,6 @@
       "last_seen": "2026-10-04"
     },
     {
-      "full_name": "backnotprop/plannotator",
-      "html_url": "https://github.com/backnotprop/plannotator",
-      "topics": [
-        "agents",
-        "claude-code",
-        "code-review",
-        "codex",
-        "obsidian",
-        "opencode",
-        "pi-mono",
-        "plan-mode",
-        "skills"
-      ],
-      "capability_tags": [
-        "agent-skill"
-      ],
-      "pipeline_roles": [
-        "editorial-quality"
-      ],
-      "appearance_count": 1,
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14"
-    },
-    {
       "full_name": "BerriAI/litellm",
       "html_url": "https://github.com/BerriAI/litellm",
       "topics": [
@@ -8607,6 +8782,30 @@
       "last_seen": "2026-09-18"
     },
     {
+      "full_name": "e2b-dev/awesome-ai-agents",
+      "html_url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "topics": [
+        "agent",
+        "ai",
+        "artificial-intelligence",
+        "autogpt",
+        "autonomous-agents",
+        "awesome",
+        "babyagi",
+        "copilot",
+        "gpt",
+        "gpt-4",
+        "gpt-engineer",
+        "openai",
+        "python"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 1,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    {
       "full_name": "Ebony-Vinyl/EAC-Desktop",
       "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop",
       "topics": [
@@ -8628,41 +8827,6 @@
       "appearance_count": 1,
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12"
-    },
-    {
-      "full_name": "EL4CTEO/blender-skills",
-      "html_url": "https://github.com/EL4CTEO/blender-skills",
-      "topics": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "blender",
-        "blender-python",
-        "bpy",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "game-assets",
-        "gemini-cli",
-        "godot",
-        "mcp",
-        "pbr",
-        "rigging",
-        "roblox",
-        "unity",
-        "unreal-engine"
-      ],
-      "capability_tags": [
-        "agent-skill",
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling",
-        "editorial-quality"
-      ],
-      "appearance_count": 1,
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18"
     },
     {
       "full_name": "EL4CTEO/fast-anything",
@@ -8742,6 +8906,41 @@
       "appearance_count": 1,
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-02"
+    },
+    {
+      "full_name": "erkamyaman/unslop-anything",
+      "html_url": "https://github.com/erkamyaman/unslop-anything",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "agent-skills-tools",
+        "agents",
+        "agentskills",
+        "ai-slop",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "expo",
+        "flutter",
+        "frontend",
+        "ionic",
+        "jetpack-compose",
+        "mobile",
+        "react-native",
+        "swiftui",
+        "ui",
+        "ux",
+        "vibe-coding"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     {
       "full_name": "ersinkoc/phonebox",
@@ -9051,6 +9250,23 @@
       "last_seen": "2026-08-20"
     },
     {
+      "full_name": "get-bb/bb",
+      "html_url": "https://github.com/get-bb/bb",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "claude-code",
+        "codex",
+        "devtools",
+        "ide"
+      ],
+      "capability_tags": [],
+      "pipeline_roles": [],
+      "appearance_count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
       "full_name": "Gitlawb/openclaude",
       "html_url": "https://github.com/Gitlawb/openclaude",
       "topics": [
@@ -9130,6 +9346,41 @@
       "appearance_count": 1,
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07"
+    },
+    {
+      "full_name": "heartleo/zlib",
+      "html_url": "https://github.com/heartleo/zlib",
+      "topics": [
+        "annas-archive",
+        "book",
+        "calibre",
+        "calibre-web",
+        "claude",
+        "cli",
+        "codex",
+        "command-line",
+        "ebook",
+        "gemini",
+        "go",
+        "golang",
+        "kindle",
+        "koreader",
+        "libgen",
+        "libgenesis",
+        "tui",
+        "weread",
+        "z-library",
+        "zlibrary"
+      ],
+      "capability_tags": [
+        "agent-skill"
+      ],
+      "pipeline_roles": [
+        "editorial-quality"
+      ],
+      "appearance_count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "full_name": "HKUDS/nanobot",
@@ -9254,6 +9505,36 @@
       "appearance_count": 1,
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29"
+    },
+    {
+      "full_name": "ItzCrazyKns/Vane",
+      "html_url": "https://github.com/ItzCrazyKns/Vane",
+      "topics": [
+        "ai-agents",
+        "ai-search-engine",
+        "answering-engine",
+        "artificial-intelligence",
+        "llm",
+        "machine-learning",
+        "open-source-ai-search-engine",
+        "perplexica",
+        "rag",
+        "search-engine",
+        "searxng",
+        "searxng-copilot",
+        "self-hosted-ai",
+        "vane"
+      ],
+      "capability_tags": [
+        "search"
+      ],
+      "pipeline_roles": [
+        "context-enrichment",
+        "multi-source-search"
+      ],
+      "appearance_count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "full_name": "jakubkrehel/skills",
@@ -9937,41 +10218,6 @@
       ],
       "pipeline_roles": [
         "editorial-quality"
-      ],
-      "appearance_count": 1,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
-    },
-    {
-      "full_name": "n8n-io/nod",
-      "html_url": "https://github.com/n8n-io/nod",
-      "topics": [
-        "agents",
-        "ai-agent",
-        "ai-assistant",
-        "anthropic",
-        "automation",
-        "browser-automation",
-        "computer-use",
-        "electron",
-        "llm",
-        "local-first",
-        "mcp",
-        "n8n",
-        "openai",
-        "personal-agent",
-        "personal-assistant",
-        "privacy",
-        "self-hosted",
-        "telegram-bot",
-        "typescript",
-        "whatsapp-bot"
-      ],
-      "capability_tags": [
-        "mcp"
-      ],
-      "pipeline_roles": [
-        "agent-tooling"
       ],
       "appearance_count": 1,
       "first_seen": "2026-11-19",
@@ -11537,6 +11783,31 @@
       "appearance_count": 1,
       "first_seen": "2026-07-15",
       "last_seen": "2026-07-15"
+    },
+    {
+      "full_name": "wrong-nebula/forma",
+      "html_url": "https://github.com/wrong-nebula/forma",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "capability_tags": [
+        "eval",
+        "mcp"
+      ],
+      "pipeline_roles": [
+        "agent-tooling",
+        "experiment-framework"
+      ],
+      "appearance_count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     {
       "full_name": "XiaoDuoYa/codex-with-chatgpt",
