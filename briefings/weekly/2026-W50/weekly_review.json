@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "week_id": "2026-W50",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "days_covered": {
+    "oss": 7,
+    "skills": 7
+  },
+  "stats": {
+    "unique_repos": {
+      "oss": 47,
+      "skills": 51
+    },
+    "total_stars_gained": {
+      "oss": 133993,
+      "skills": 211853
+    },
+    "top_topics": {
+      "oss": [
+        "claude-code",
+        "mcp",
+        "ai",
+        "llm",
+        "ai-agents"
+      ],
+      "skills": [
+        "claude-code",
+        "ai-agents",
+        "ai",
+        "codex",
+        "claude"
+      ]
+    },
+    "repeat_repos": {
+      "oss": [
+        {
+          "full_name": "morluto/rea",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "days_appeared": 5
+        },
+        {
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "days_appeared": 2
+        },
+        {
+          "full_name": "ScrapeCreators/social-media-research-skills",
+          "days_appeared": 2
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "days_appeared": 2
+        },
+        {
+          "full_name": "wrong-nebula/sculta",
+          "days_appeared": 2
+        }
+      ],
+      "skills": [
+        {
+          "full_name": "stablyai/orca",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "days_appeared": 6
+        },
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "days_appeared": 5
+        },
+        {
+          "full_name": "morluto/rea",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "days_appeared": 2
+        }
+      ]
+    },
+    "cross_edition_overlap": [
+      "D4Vinci/Scrapling",
+      "DietrichGebert/ponytail",
+      "OpenMontageInc/OpenMontage",
+      "ScrapeCreators/social-media-research-skills",
+      "ZhuLinsen/daily_stock_analysis",
+      "addyosmani/agent-skills",
+      "cheaper-inference/OmniRoute",
+      "elementalsouls/Claude-BugHunter",
+      "erkamyaman/rust-anything",
+      "genspark-ai/genoffice",
+      "koala73/worldmonitor",
+      "milind-soni/OpenMausBot",
+      "mksglu/context-mode",
+      "morluto/rea",
+      "mukul975/Anthropic-Cybersecurity-Skills",
+      "paperclipai/paperclip",
+      "pierridotite/mobile-agent-testers",
+      "pingdotgg/t3code",
+      "rohitg00/ai-engineering-from-scratch",
+      "ruvnet/ruflo",
+      "xerj-org/xerj"
+    ],
+    "ranking_modes": [
+      "delta_7d"
+    ],
+    "standouts": {
+      "oss": [
+        {
+          "full_name": "pingdotgg/t3code",
+          "total_stars_gained": 58440,
+          "days_appeared": 7,
+          "excerpt": "T3 Code is an open-source control plane that runs Claude Code, Codex, and other ACP-compatible coding agents on your local machine and exposes them through a single interface across desktop, web, iOS, and Android."
+        },
+        {
+          "full_name": "morluto/rea",
+          "total_stars_gained": 58365,
+          "days_appeared": 7,
+          "excerpt": "REA is an MCP-compatible toolkit (MCP is a standard protocol for connecting AI agents to external tools) that lets AI coding agents inspect native binaries, JavaScript and Electron apps, .NET assemblies, and websites without source code, then returns evidence-backed explanations of how features work."
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "total_stars_gained": 37279,
+          "days_appeared": 5,
+          "excerpt": "ARTEX is a self-hosted, LLM-driven penetration testing platform where a planner decomposes goals into intents, workers execute them with real tools, and every finding is bound to captured HTTP traffic through a recording MITM proxy."
+        },
+        {
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "total_stars_gained": 35069,
+          "days_appeared": 4,
+          "excerpt": "DSH Go is a Flutter-based Android app (iOS in progress) that runs DeepSeek Harness on mobile, with animated desktop-overlay pets (Deepy and the whale girl) that reflect agent state such as typing, task complete, and waiting for confirmation."
+        },
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "total_stars_gained": 15964,
+          "days_appeared": 2,
+          "excerpt": "Claude-BugHunter is a Claude Code skill bundle that loads 85 skills and 16 slash commands covering 681 disclosed HackerOne report patterns across 24 vulnerability classes, plus enterprise identity attack chains for platforms like M365/Entra, Okta, and vCenter."
+        }
+      ],
+      "skills": [
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "total_stars_gained": 277834,
+          "days_appeared": 5,
+          "excerpt": "A coding-agent skill that audits a full codebase for security defects, reviews per-branch changes in CI, and runs a six-phase multi-agent workflow that independently verifies each finding."
+        },
+        {
+          "full_name": "stablyai/orca",
+          "total_stars_gained": 139295,
+          "days_appeared": 7,
+          "excerpt": "Orca is a desktop, mobile, and remote IDE that runs fleets of AI coding bots (Claude Code, Codex, Grok) across parallel workspaces, with orchestration, Slack/Linear/GitHub triggers, and a chat-or-terminal interface."
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "total_stars_gained": 50412,
+          "days_appeared": 6,
+          "excerpt": "T3 Code is an open-source control plane from the team behind T3 Stack that runs Claude Code, Codex, and other ACP-compatible coding agents on your machine and exposes them through a single interface across desktop, web, iOS, and Android."
+        },
+        {
+          "full_name": "morluto/rea",
+          "total_stars_gained": 35016,
+          "days_appeared": 4,
+          "excerpt": "REA is an MCP-compatible toolkit, where MCP is a protocol that lets AI agents call external tools, that connects coding agents to inspection tools for native binaries, JavaScript and Electron apps, .NET assemblies, and websites without source code, returning findings with supporting evidence."
+        },
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "total_stars_gained": 15962,
+          "days_appeared": 2,
+          "excerpt": "claude-bughunter is a Claude Code skill bundle that loads 85 skills and 16 slash commands covering 681 disclosed HackerOne report patterns across 24 vulnerability classes, enterprise identity chains, and engagement scaffolding for authorized bug-hunting and red-team work."
+        }
+      ]
+    }
+  },
+  "narrative": {
+    "executive": "The dominant theme of W50 is infrastructure for running AI coding agents at scale, not the agents themselves. T3 Code (an open-source hub that connects Claude Code, Codex, and similar tools through one interface on any device) and Orca (a desktop and mobile IDE that orchestrates fleets of coding bots across parallel workspaces) both held trending positions every day of the week, signaling that teams are moving from experimenting with individual AI coders to managing them in coordinated workflows. Cloudflare published a security-audit skill that runs a six-phase, multi-agent review of an entire codebase, which suggests enterprise-grade quality gates for AI-generated code are arriving as packaged, reusable components rather than custom builds. The security angle was unusually loud this week, with ARTEX (a self-hosted AI penetration testing platform) and Claude-BugHunter (a 681-pattern vulnerability skill bundle) also breaking through, pointing to a consolidation of offensive security tooling around LLM orchestration. The watch item for the quarter: open-source agent control planes are maturing fast, and the team or vendor that standardizes how coding agents are triggered, monitored, and audited may define the developer platform layer of 2027.",
+    "generalist": "Two clear themes dominated the builder stack this week: unified agent control planes and security-focused agent skills. On the control-plane side, both T3 Code and Orca showed sustained traction all week. T3 Code functions as a single local hub that can run Claude Code, Codex, or any ACP-compatible agent and expose them through one consistent UI across desktop, mobile, and web. Orca takes a similar idea further by managing fleets of coding bots across parallel workspaces with Slack, Linear, and GitHub integrations. REA, an MCP-compatible toolkit, also held strong across both editions. It gives coding agents the ability to reverse-engineer native binaries, Electron apps, .NET assemblies, and websites without needing source code, which is a meaningful unlock for agents working on legacy or closed codebases.\n\nThe security tooling signal was unusually concentrated. Cloudflare dropped a security-audit skill that plugs into coding agents and runs an independent six-phase multi-agent verification pass over a full codebase, making it easy to wire rigorous security review into CI. ARTEX takes a different angle as a self-hosted LLM-driven penetration testing platform where a planner breaks goals into subtasks and workers execute them against real targets, with findings tied to captured traffic through a built-in proxy. Claude-BugHunter rounds out the security cluster as a skill bundle that arms Claude Code with 681 HackerOne-derived vulnerability patterns and enterprise identity attack chains. Taken together, these three signal that AI-assisted offensive and defensive security work is shifting from ad-hoc prompting to structured, repeatable skill packages.",
+    "statistician": "The skills edition recorded notably higher total stars gained than the open-source edition this week (roughly 212k versus 134k across similar repo counts), but that gap is largely explained by the Cloudflare security-audit skill, which alone accounted for a disproportionate share of skills-side momentum. Projects like T3 Code and REA appeared in both editions and accumulated stars independently in each, so their cross-edition totals should not be added together as if they represent distinct audiences. The seven-day consecutive appearance of morluto/rea and stablyai/orca is a reliable signal of genuine sustained interest, while projects with two- or three-day streaks may reflect a single coverage spike rather than a broad community trend."
+  },
+  "email": {
+    "verdict": "Security ate the week: a Cloudflare skill that audits your codebase for vulnerabilities held the top spot on Skill Tastemakers for five straight days, and nearly everything else with staying power was a bug-hunting or penetration-testing tool.",
+    "body": "Start with the number that actually stands out. [Cloudflare's security-audit-skill](https://github.com/cloudflare/security-audit-skill), a coding-agent skill (a bundle of instructions and tools you install so an AI coding assistant can do a specific job) that audits an entire codebase for security defects and reviews per-branch changes in CI, pulled nearly 280,000 attention points across five days. That is not a blip. It held the Skill Tastemakers top spot every single day from Wednesday through Sunday.\n\nThe rest of the week reinforced the same theme. [ARTEX](https://github.com/BaaRai/ARTEX), a self-hosted platform where an AI planner breaks a penetration-testing goal into steps and workers execute them with real tools, spent five days on AI Tastemakers. [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), a skill bundle that loads 85 behaviors and 16 slash commands built from 681 disclosed HackerOne vulnerability reports, joined both lists late in the week. [REA](https://github.com/morluto/rea), a toolkit that lets AI agents inspect software without source code and return evidence-backed findings, held both lists all seven days.\n\nRunning alongside this was a quieter thread: [T3 Code](https://github.com/pingdotgg/t3code), a control plane that runs Claude Code, Codex, and other compatible coding agents through a single interface on desktop, web, and mobile, also held both lists all week.\n\nWhat the week's attention suggests is that the security-tooling layer for AI agents is consolidating fast. The interesting question for builders is not whether to add security review to an agentic workflow, but which of these tools fits the one you are already running."
+  },
+  "generated_at": "2026-12-13T08:23:39.442Z"
+}
