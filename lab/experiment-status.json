@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T23:57:58.535Z",
+  "generated_at": "2026-12-14T12:44:30.975Z",
   "project_id": "489599",
   "posthog_host": "https://us.posthog.com",
   "skipped": false,
@@ -140,9 +140,14 @@
     },
     "EXP-20260913-whynow-memory-skills": {
       "metric_posthog": "event:repo_click?section=skills",
-      "metric_current": null,
-      "metric_daily": [],
-      "metric_window_sum": null,
+      "metric_current": 1,
+      "metric_daily": [
+        {
+          "date": "2026-12-14",
+          "value": 1
+        }
+      ],
+      "metric_window_sum": 1,
       "metric_fetch_error": null
     }
   }
