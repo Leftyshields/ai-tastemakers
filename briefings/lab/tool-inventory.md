@@ -1,6 +1,6 @@
 # Tool inventory — digest-featured candidates
 
-_Generated 2026-12-14T06:18:27.264Z from 411 briefing artifact(s)._
+_Generated 2026-12-14T06:34:00.589Z from 411 briefing artifact(s)._
 
 Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by capability and mapped to pipeline roles.
 
