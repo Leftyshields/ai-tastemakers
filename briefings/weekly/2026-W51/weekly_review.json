@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "week_id": "2026-W51",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "days_covered": {
+    "oss": 7,
+    "skills": 7
+  },
+  "stats": {
+    "unique_repos": {
+      "oss": 41,
+      "skills": 46
+    },
+    "total_stars_gained": {
+      "oss": 179740,
+      "skills": 225722
+    },
+    "top_topics": {
+      "oss": [
+        "mcp",
+        "ai-agents",
+        "claude-code",
+        "llm",
+        "ai"
+      ],
+      "skills": [
+        "claude-code",
+        "agent-skills",
+        "ai-agents",
+        "codex",
+        "mcp"
+      ]
+    },
+    "repeat_repos": {
+      "oss": [
+        {
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "wrong-nebula/sculta",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "days_appeared": 6
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "walidboulanouar/freefall",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "days_appeared": 3
+        },
+        {
+          "full_name": "mvanhorn/last30days-skill",
+          "days_appeared": 2
+        }
+      ],
+      "skills": [
+        {
+          "full_name": "stablyai/orca",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "days_appeared": 6
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "days_appeared": 6
+        },
+        {
+          "full_name": "walidboulanouar/freefall",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "days_appeared": 3
+        },
+        {
+          "full_name": "morluto/rea",
+          "days_appeared": 3
+        },
+        {
+          "full_name": "hindsightai/hindsight",
+          "days_appeared": 2
+        }
+      ]
+    },
+    "cross_edition_overlap": [
+      "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "ahujasid/mcp-for-blender",
+      "career-ops-hq/career-ops",
+      "citrolabs/ego-lite",
+      "clipy-recorder/clipy",
+      "doorlessai/explainer-video",
+      "emilkowalski/skills",
+      "heygen-com/hyperframes",
+      "kajisho5/ffmpeg-skill",
+      "lemomo-ai/lemo-opuscar",
+      "morluto/rea",
+      "mvanhorn/last30days-skill",
+      "obsidianmd/obsidian-skills",
+      "pingdotgg/t3code",
+      "shanraisshan/claude-code-best-practice",
+      "tt-a1i/archify",
+      "walidboulanouar/freefall",
+      "yihui-dev/awesome-opus5-5-videos",
+      "yikart/AiToEarn"
+    ],
+    "ranking_modes": [
+      "delta_7d"
+    ],
+    "standouts": {
+      "oss": [
+        {
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "total_stars_gained": 116651,
+          "days_appeared": 7,
+          "excerpt": "DSH Go is a Flutter mobile client for DeepSeek Harness, a coding-agent runtime, that runs natively on Android, iOS, and HarmonyOS and can remotely control a desktop machine alongside on-device use."
+        },
+        {
+          "full_name": "wrong-nebula/sculta",
+          "total_stars_gained": 97572,
+          "days_appeared": 7,
+          "excerpt": "Sculta is a roughly 1.7 MB pure-Rust headless 3D modeling engine built as a lightweight alternative to headless Blender for AI agent pipelines, exposing a declarative pipe language, manifold CSG boolean operations, and a zero-GPU renderer via CLI, WASM, and an MCP server."
+        },
+        {
+          "full_name": "walidboulanouar/freefall",
+          "total_stars_gained": 79055,
+          "days_appeared": 4,
+          "excerpt": "Freefall is an open-source voice and screen agent for macOS, Windows, and Linux that streams your screen, accepts voice commands, and controls the desktop using any model backend, including OpenAI, Anthropic, Gemini, or a local model."
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "total_stars_gained": 63678,
+          "days_appeared": 6,
+          "excerpt": "HyperFrames is an open-source TypeScript framework by HeyGen that renders HTML, CSS, JavaScript, and media into deterministic MP4 videos, paired with a hosted Studio app and CLI for agent-driven video creation and editing."
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "total_stars_gained": 35033,
+          "days_appeared": 4,
+          "excerpt": "T3 Code is an open-source control plane that runs Claude Code, Codex, and other ACP-compatible coding agents on your machine and surfaces them through a single interface across desktop, web, iOS, and Android."
+        }
+      ],
+      "skills": [
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "total_stars_gained": 175524,
+          "days_appeared": 3,
+          "excerpt": "A coding-agent skill that runs multi-phase security audits on a codebase, using isolated sub-agents to find vulnerabilities, verify findings independently, and output structured reports with attack paths and fixes."
+        },
+        {
+          "full_name": "stablyai/orca",
+          "total_stars_gained": 144926,
+          "days_appeared": 7,
+          "excerpt": "Orca is an open-source agent IDE that runs a fleet of bots (Claude Code, Codex, Grok, and others) across parallel workspaces, with orchestration, chat or terminal modes, and mobile access via your own subscriptions."
+        },
+        {
+          "full_name": "walidboulanouar/freefall",
+          "total_stars_gained": 78987,
+          "days_appeared": 4,
+          "excerpt": "Freefall is an open-source macOS voice and screen agent (Windows MSI and Linux AppImage builds in preview) that streams your screen and voice to any model, including OpenAI, Anthropic, Gemini, OpenRouter, or a local model, and acts on your desktop while you talk."
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "total_stars_gained": 63681,
+          "days_appeared": 6,
+          "excerpt": "HyperFrames is an open-source TypeScript framework by HeyGen that converts HTML, CSS, JavaScript, and media into deterministic MP4 videos, with an optional Studio app and AI agent integration via Claude Code, Codex, and Cursor."
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "total_stars_gained": 52030,
+          "days_appeared": 6,
+          "excerpt": "T3 Code is an open-source control plane that runs Claude Code, Codex, and other ACP-compatible coding agents on your machine and exposes them through a single interface across desktop, web, iOS, and Android."
+        }
+      ]
+    }
+  },
+  "narrative": {
+    "executive": "The week of December 14-20 showed strong momentum around tools that let AI agents do work that previously required humans at a keyboard. DSH Go brought a DeepSeek-based coding agent runtime to mobile devices including Android, iOS, and HarmonyOS. Sculta offered a tiny Rust-based 3D modeling engine built specifically for AI pipelines, signaling that purpose-built infrastructure for agents is maturing fast. Freefall, a voice-and-screen agent for all major desktop platforms, and T3 Code, a unified control plane for running multiple coding agents side by side, both appeared in both the open-source and agent-skills charts, suggesting the market is consolidating around multi-model, multi-platform orchestration. The quarter's watch item: teams that standardize on a single agent control plane now will have a meaningful head start when enterprises begin auditing and governing agent activity at scale.",
+    "generalist": "The builder stack shifted noticeably toward agent infrastructure this week. Sculta is the most architecturally interesting new entry: a 1.7 MB pure-Rust headless 3D modeling engine designed from the ground up to fit inside agent pipelines, complete with an MCP server and WASM target, so an agent can generate or manipulate geometry without spinning up a full Blender instance. HyperFrames from HeyGen takes a similar \"headless rendering for agents\" angle but for video, turning HTML and CSS into deterministic MP4s that Claude Code, Codex, or Cursor can produce and edit programmatically.\n\nOn the orchestration side, both T3 Code and Orca (the agent IDE from StablyAI) stayed in the charts all week. T3 Code is a control plane that routes work across Claude Code, Codex, and other ACP-compatible agents through one interface on desktop, web, and mobile. Orca runs those same agents in parallel workspaces with its own orchestration layer. The Cloudflare security-audit skill was the week's top performer in the skills chart: it spins up isolated sub-agents to find vulnerabilities, cross-checks findings independently, and produces structured reports with attack paths and suggested fixes, a good example of how multi-agent verification is becoming a first-class pattern.",
+    "statistician": "All rankings this week use a 7-day star-delta window, so repos that launched earlier in the week and held attention look better than something that spiked on a single day. The skills chart total (225,722 stars gained across 46 repos) runs notably higher than the open-source chart (179,740 across 41 repos), which partly reflects that several cross-edition repos, 19 appeared in both lists, accumulate counts in each bucket independently rather than being deduplicated across them."
+  },
+  "email": {
+    "verdict": "The week's attention went to one question: now that coding agents exist, what do you actually use to run and control them?",
+    "body": "[Freefall](https://github.com/walidboulanouar/freefall), a voice and screen agent that streams your display, takes spoken commands, and controls your desktop using whatever model backend you point it at, closed the week holding the top spot on both AI Tastemakers and Skill Tastemakers simultaneously. That is rare. It suggests something beyond novelty.\n\nZoom out and the week's shape becomes clear. Three different projects all attacked the same gap: coding agents are powerful in theory, messy to run in practice.\n\n[T3 Code](https://github.com/pingdotgg/t3code) is a control plane that runs Claude Code, Codex, and other compatible coding agents on your machine, then surfaces them through one interface on desktop, web, and mobile. [Orca](https://github.com/stablyai/orca), a seven-day fixture on Skill Tastemakers (the daily list of skills you install on an agent), runs a fleet of those same bots across parallel workspaces with orchestration built in. And [Cloudflare's security-audit-skill](https://github.com/cloudflare/security-audit-skill), which led Skill Tastemakers for three straight days, shows the next step: a skill that sends isolated sub-agents through a codebase hunting for vulnerabilities, then verifies the findings independently before writing a structured report.\n\nThe pattern is not that agents arrived. It is that the tooling around running and trusting them is consolidating fast. The interesting problems right now are orchestration, verification, and control, not the models themselves."
+  },
+  "generated_at": "2026-12-20T19:18:29.088Z"
+}
