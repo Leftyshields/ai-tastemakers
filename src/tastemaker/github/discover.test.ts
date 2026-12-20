@@ -41,6 +41,7 @@ function baseConfig(overrides: Partial<AppConfig> = {}): AppConfig {
     skillsExtraDiscovery: true,
     humanizerPolish: false,
     enrichCompress: false,
+    outcomeFirstBlurbs: false,
     ...overrides,
   };
 }

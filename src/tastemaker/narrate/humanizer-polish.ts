@@ -75,7 +75,10 @@ export function validatePolishedBrief(
   return null;
 }
 
-export function buildHumanizerPolishPrompt(items: HumanizerPolishItem[]): string {
+export function buildHumanizerPolishPrompt(
+  items: HumanizerPolishItem[],
+  options?: { outcomeFirstBlurbs?: boolean },
+): string {
   const payload = items.map((item) => ({
     full_name: item.full_name,
     html_url: item.html_url,
@@ -87,6 +90,13 @@ export function buildHumanizerPolishPrompt(items: HumanizerPolishItem[]): string
     '{"repos":[{"full_name":"owner/repo","brief":"**What it does:** ...\\n\\n**Why now:** ...\\n\\n**Build with it:** ..."}]}',
     "",
     "Include every repository from the input. Do not drop repos.",
+    ...(options?.outcomeFirstBlurbs
+      ? [
+          "",
+          "Outcome-first briefs: preserve any `Category · Stack / Compat` metadata line directly above **What it does:**.",
+          "Keep verb-first **What it does:** openers. Do not rewrite them back to \"[Name] is a…\" or drop the metadata line.",
+        ]
+      : []),
     "",
     JSON.stringify({ repos: payload }, null, 2),
   ].join("\n");
@@ -160,6 +170,7 @@ export function itemsFromReposAndBriefs(
 
 export interface HumanizerPolishConfig {
   humanizerPolish: boolean;
+  outcomeFirstBlurbs?: boolean;
   anthropicApiKey: string;
   anthropicModel: string;
 }
@@ -174,7 +185,9 @@ export async function runHumanizerPolishIfEnabled(
     return { briefs };
   }
   const items = itemsFromReposAndBriefs(repos, briefs);
-  const polish = await polishFn(config.anthropicApiKey, config.anthropicModel, items);
+  const polish = await polishFn(config.anthropicApiKey, config.anthropicModel, items, {
+    outcomeFirstBlurbs: config.outcomeFirstBlurbs,
+  });
   const merged = new Map(briefs);
   for (const [name, text] of polish.briefs) {
     merged.set(name, text);
@@ -186,6 +199,7 @@ export async function humanizerPolishBriefs(
   apiKey: string,
   model: string,
   items: HumanizerPolishItem[],
+  options?: { outcomeFirstBlurbs?: boolean },
 ): Promise<HumanizerPolishBatchResult> {
   const empty = (): HumanizerPolishBatchResult => ({
     briefs: new Map(items.map((i) => [i.full_name, sanitizeBriefOutput(i.brief)])),
@@ -197,17 +211,25 @@ export async function humanizerPolishBriefs(
 
   if (items.length === 0) return empty();
 
-  const prompt = buildHumanizerPolishPrompt(items);
+  const prompt = buildHumanizerPolishPrompt(items, options);
   const prompt_chars = prompt.length;
   const expectedNames = new Set(items.map((i) => i.full_name));
   const started = Date.now();
+
+  const systemPrompt = options?.outcomeFirstBlurbs
+    ? [
+        HUMANIZER_POLISH_SYSTEM_PROMPT,
+        "When a brief has a Category · Stack / Compat metadata line above **What it does:**, keep it.",
+        "Keep verb-first **What it does:** openers; do not rewrite them into \"[Name] is a…\" openers.",
+      ].join(" ")
+    : HUMANIZER_POLISH_SYSTEM_PROMPT;
 
   try {
     const client = new Anthropic({ apiKey });
     const message = await client.messages.create({
       model,
       max_tokens: Math.min(8192, 400 + items.length * 450),
-      system: HUMANIZER_POLISH_SYSTEM_PROMPT,
+      system: systemPrompt,
       messages: [{ role: "user", content: prompt }],
     });
     const latency_ms = Date.now() - started;

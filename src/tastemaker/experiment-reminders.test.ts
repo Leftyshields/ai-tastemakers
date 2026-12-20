@@ -196,6 +196,7 @@ describe("runExperimentReminders", () => {
     skillsExtraDiscovery: false,
     humanizerPolish: false,
     enrichCompress: false,
+    outcomeFirstBlurbs: false,
     experimentReminderTo: "ops@example.com",
     resendApiKey: "re_test",
     digestEmailFrom: "Ops <ops@example.com>",

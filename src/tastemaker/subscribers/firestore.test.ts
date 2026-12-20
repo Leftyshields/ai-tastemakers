@@ -42,6 +42,7 @@ const base: AppConfig = {
   skillsExtraDiscovery: false,
   humanizerPolish: false,
   enrichCompress: false,
+  outcomeFirstBlurbs: false,
 };
 
 describe("subscriberDocId", () => {

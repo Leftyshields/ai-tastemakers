@@ -39,4 +39,13 @@ describe("home-index-layout", () => {
     const brief = "**What it does:** REA is an MCP server.\n\n**Why now:** Hot.";
     expect(briefSummaryForPick(brief)).toBe("REA is an MCP server.");
   });
+
+  it("briefSummaryForPick uses What it does, not metadata line", () => {
+    const brief = [
+      "MCP · Rust / Claude Code",
+      "**What it does:** Runs Ghidra-backed disassembly for agents.",
+      "**Why now:** Hot.",
+    ].join("\n");
+    expect(briefSummaryForPick(brief)).toBe("Runs Ghidra-backed disassembly for agents.");
+  });
 });

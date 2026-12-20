@@ -8,13 +8,15 @@ import type {
 } from "../types.js";
 import type { RankingMode } from "../types.js";
 import type { WeekWindow } from "./week.js";
-
-const WHAT_IT_DOES_RE = /\*\*What it does:\*\*\s*([^\n]+)/i;
+import { extractBriefSection } from "../narrate/sanitize.js";
 
 export function extractBriefExcerpt(brief: string | null): string {
   if (!brief?.trim()) return "";
-  const match = WHAT_IT_DOES_RE.exec(brief);
-  if (match) return match[1].trim();
+  const what = extractBriefSection(brief, "**What it does:**");
+  if (what) {
+    const firstSentence = what.split(/(?<=[.!?])\s+/)[0]?.trim();
+    return firstSentence ?? what.trim().slice(0, 200);
+  }
   const firstSentence = brief.split(/(?<=[.!?])\s+/)[0]?.trim();
   return firstSentence ?? brief.trim().slice(0, 200);
 }

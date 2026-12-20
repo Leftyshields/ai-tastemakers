@@ -20,6 +20,15 @@ describe("extractBriefExcerpt", () => {
   it("returns empty for null", () => {
     expect(extractBriefExcerpt(null)).toBe("");
   });
+
+  it("skips outcome-first metadata line", () => {
+    const brief = [
+      "3D Modeling · Rust CLI / MCP / WASM",
+      "**What it does:** Generates GLB exports for agents.",
+      "**Why now:** Y.",
+    ].join("\n");
+    expect(extractBriefExcerpt(brief)).toBe("Generates GLB exports for agents.");
+  });
 });
 
 describe("aggregateWeek", () => {

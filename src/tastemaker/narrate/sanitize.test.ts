@@ -117,6 +117,31 @@ describe("sanitizeBriefOutput", () => {
     expect(sanitizeBriefOutput("   ")).toBeNull();
   });
 
+  it("preserves a valid metadata line above What it does", () => {
+    const withMeta = [
+      "3D Modeling · Rust CLI / MCP / WASM",
+      "**What it does:** Generates GLB exports for agents.",
+      "**Why now:** Trending.",
+      "**Build with it:** Run the CLI once.",
+    ].join("\n");
+    const cleaned = sanitizeBriefOutput(withMeta);
+    expect(cleaned).toContain("3D Modeling · Rust CLI / MCP / WASM");
+    expect(cleaned).toMatch(
+      /^3D Modeling · Rust CLI \/ MCP \/ WASM\n\*\*What it does:\*\*/,
+    );
+  });
+
+  it("strips arbitrary preamble but keeps labeled sections", () => {
+    const dirty = `Sure, here is the brief:
+
+**What it does:** Generates GLB exports for agents.
+**Why now:** Trending.
+**Build with it:** Run the CLI once.`;
+    const cleaned = sanitizeBriefOutput(dirty);
+    expect(cleaned).not.toMatch(/Sure, here/i);
+    expect(cleaned).toContain("**What it does:**");
+  });
+
   it("strips em dashes from section bodies", () => {
     const withDash = CLEAN_BRIEF.replace(
       "simplest working thing.",

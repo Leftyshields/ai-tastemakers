@@ -109,6 +109,15 @@ describe("buildHumanizerPolishPrompt", () => {
     expect(prompt).toContain("a/one");
     expect(prompt).toContain('"repos"');
   });
+
+  it("adds outcome-first preservation instructions when enabled", () => {
+    const prompt = buildHumanizerPolishPrompt(
+      [{ full_name: "a/one", html_url: "https://github.com/a/one", brief: sampleBrief }],
+      { outcomeFirstBlurbs: true },
+    );
+    expect(prompt).toContain("Category · Stack / Compat");
+    expect(prompt).toContain("verb-first");
+  });
 });
 
 describe("itemsFromReposAndBriefs", () => {

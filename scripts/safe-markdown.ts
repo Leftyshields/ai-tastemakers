@@ -1,4 +1,5 @@
 import { marked } from "marked";
+import { expandBriefMetadataLineBreakForDisplay } from "../src/tastemaker/narrate/brief-metadata.js";
 
 marked.setOptions({ gfm: true, breaks: false });
 
@@ -112,6 +113,11 @@ export function sanitizeHtml(html: string): string {
     const safeAttrs = sanitizeAttrs(tag, attrs);
     return VOID_TAGS.has(tag) ? `<${tag}${safeAttrs} />` : `<${tag}${safeAttrs}>`;
   });
+}
+
+/** Repo brief bodies may include a single-line metadata row above **What it does:** */
+export function renderBriefMarkdown(markdown: string): string {
+  return renderSafeMarkdown(expandBriefMetadataLineBreakForDisplay(markdown));
 }
 
 export function renderSafeMarkdown(markdown: string): string {

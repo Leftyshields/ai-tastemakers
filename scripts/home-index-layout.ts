@@ -8,6 +8,7 @@ import {
   type LabBadgeInfo,
 } from "./lab/lab-tested-badge.js";
 import { loadExperimentsFile } from "./lab/validate-experiments.js";
+import { extractBriefSection } from "../src/tastemaker/narrate/sanitize.js";
 export interface HomeIndexPaths {
   brief: (date: string) => string;
   subscribe: string;
@@ -154,8 +155,8 @@ export function sanitizeHomeVisibleText(text: string): string {
 
 export function briefSummaryForPick(brief: string | null | undefined, maxLen = 200): string {
   if (!brief?.trim()) return "";
-  const blocks = brief.split(/\n\n+/);
-  let first = stripMarkdownInline(blocks[0] ?? brief);
+  const what = extractBriefSection(brief, "**What it does:**");
+  let first = stripMarkdownInline(what || (brief.split(/\n\n+/)[0] ?? brief));
   first = first.replace(/^What it does:\s*/i, "");
   first = sanitizeHomeVisibleText(first);
   if (first.length <= maxLen) return first;
