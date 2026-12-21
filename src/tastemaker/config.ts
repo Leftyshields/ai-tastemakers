@@ -149,6 +149,7 @@ export function loadConfig(options?: {
         : false,
     humanizerPolish: parseEnvBool("DIGEST_HUMANIZER_POLISH"),
     enrichCompress: parseEnvBool("DIGEST_ENRICH_COMPRESS"),
+    outcomeFirstBlurbs: parseEnvBool("DIGEST_OUTCOME_FIRST_BLURBS"),
     experimentId: (() => {
       const id = process.env.EXPERIMENT_ID?.trim();
       if (!id) return undefined;

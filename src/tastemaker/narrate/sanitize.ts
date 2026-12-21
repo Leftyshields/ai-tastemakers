@@ -1,4 +1,5 @@
 import { stripEmDashesFromProse } from "./brief-voice.js";
+import { extractLeadingMetadataLine } from "./brief-metadata.js";
 
 /** Labels Claude is required to emit. Publish path keeps only these. */
 export const BRIEF_SECTION_LABELS = [
@@ -97,12 +98,20 @@ export function sanitizeBriefOutput(brief: string | null): string | null {
   const trimmed = brief.trim();
   if (!trimmed) return null;
 
+  const metadataLine = extractLeadingMetadataLine(trimmed);
+
   const parts: string[] = [];
   for (const label of BRIEF_SECTION_LABELS) {
     const body = stripEmDashesFromProse(stripInjectionAsides(extractBriefSection(trimmed, label)));
     if (body) parts.push(`${label} ${body}`);
   }
-  if (parts.length > 0) return stripEmDashesFromProse(parts.join("\n\n"));
+  if (parts.length > 0) {
+    const sections = stripEmDashesFromProse(parts.join("\n\n"));
+    if (metadataLine) {
+      return `${metadataLine}\n${sections}`;
+    }
+    return sections;
+  }
 
   const stripped = stripEmDashesFromProse(stripInjectionAsides(trimmed));
   if (!stripped || INJECTION_ASIDE.test(stripped) || looksLikeInjection(stripped)) {

@@ -87,6 +87,7 @@ describe("runPipeline integration", () => {
       skillsExtraDiscovery: false,
       humanizerPolish: false,
       enrichCompress: false,
+      outcomeFirstBlurbs: false,
     };
   });
 

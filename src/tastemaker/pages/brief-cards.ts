@@ -6,7 +6,7 @@ import {
   renderDigestLabBadgeBlurbHtml,
 } from "../../../scripts/lab/lab-post-header.js";
 import { newRepoMarkdownSuffix } from "../writers/new-badge.js";
-import { renderSafeMarkdown } from "../../../scripts/safe-markdown.js";
+import { renderBriefMarkdown, renderSafeMarkdown } from "../../../scripts/safe-markdown.js";
 import {
   labBadgeForRepo,
   renderLabTestedBadgePagesHtml,
@@ -102,7 +102,7 @@ export function renderDigestRepoCard(
   const titleHref = escape(titleHrefRaw);
   const buttonHref = escape(buttonHrefRaw);
   const meta = escape(formatMeta(repo, rankingMode));
-  let briefInner = repo.brief ? renderSafeMarkdown(repo.brief) : "";
+  let briefInner = repo.brief ? renderBriefMarkdown(repo.brief) : "";
   if (outbound && briefInner) {
     briefInner = rewriteOutboundLinksInHtml(briefInner, {
       ...outbound,

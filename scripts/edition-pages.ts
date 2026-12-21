@@ -6,7 +6,7 @@ import {
   type EditionDefinition,
   type EditionId,
 } from "../src/tastemaker/editions.js";
-import { renderSafeMarkdown } from "./safe-markdown.js";
+import { renderBriefMarkdown as renderRepoBriefMarkdown, renderSafeMarkdown } from "./safe-markdown.js";
 import { briefingsDirForEdition } from "../src/tastemaker/editions.js";
 import { normalizeLegacyNewMarkdown } from "../src/tastemaker/writers/new-badge.js";
 import { loadAllExperiments, writeExperimentsData } from "./lab/aggregate-experiments.js";
@@ -567,7 +567,7 @@ function renderBriefMarkdown(brief: string | null | undefined): string {
   if (!brief?.trim()) {
     return '<p class="text-stone-500">-</p>';
   }
-  return renderSafeMarkdown(brief);
+  return renderRepoBriefMarkdown(brief);
 }
 
 function renderShadowRepoSection(

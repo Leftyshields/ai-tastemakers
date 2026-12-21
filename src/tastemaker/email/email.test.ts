@@ -198,6 +198,17 @@ describe("digestEmailPreheader", () => {
 describe("renderBriefForPlainText", () => {
   it("strips markdown bold markers", () => {
     expect(renderBriefForPlainText("**What it does:** Demo.")).toBe("What it does: Demo.");
+
+    const withMeta = [
+      "Tools · Rust CLI",
+      "**What it does:** Exports meshes for agents.",
+    ].join("\n");
+    expect(renderBriefForPlainText(withMeta)).toBe(
+      "Tools · Rust CLI\nWhat it does: Exports meshes for agents.",
+    );
+    const htmlMeta = renderBriefForEmail(withMeta);
+    expect(htmlMeta).toContain("Tools · Rust CLI");
+    expect(htmlMeta).toContain("<strong>What it does:</strong>");
   });
 });
 
@@ -246,6 +257,7 @@ describe("shouldSendDigestEmail", () => {
   skillsExtraDiscovery: false,
   humanizerPolish: false,
   enrichCompress: false,
+  outcomeFirstBlurbs: false,
   };
 
   it("returns false when email env incomplete", async () => {

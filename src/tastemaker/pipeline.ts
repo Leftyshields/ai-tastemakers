@@ -179,9 +179,10 @@ export async function runPipeline(
   const narrateTreatmentOpts: NarrationOptions = {
     structuredContext: config.narrateStructuredContext,
     ponytail: config.narratePonytail,
+    outcomeFirstBlurbs: config.outcomeFirstBlurbs,
   };
   const hasNarrateTreatment =
-    config.narrateStructuredContext || config.narratePonytail;
+    config.narrateStructuredContext || config.narratePonytail || config.outcomeFirstBlurbs;
   const narrateShadow = config.enrichShadow && hasNarrateTreatment && useExternalEnrich;
   const enrichShadow = config.enrichShadow && !hasNarrateTreatment;
   const sideBySideNarrate = useExternalEnrich && enrichShadow;

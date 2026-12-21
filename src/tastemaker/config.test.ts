@@ -42,6 +42,22 @@ describe("loadConfig", () => {
     expect(config.humanizerPolish).toBe(true);
   });
 
+  it("parses DIGEST_OUTCOME_FIRST_BLURBS when set", () => {
+    process.env.GITHUB_TOKEN = "gh";
+    process.env.ANTHROPIC_API_KEY = "sk";
+    process.env.DIGEST_OUTCOME_FIRST_BLURBS = "1";
+    const config = loadConfig({ editionId: "oss", rootDir: tempRoot });
+    expect(config.outcomeFirstBlurbs).toBe(true);
+  });
+
+  it("defaults DIGEST_OUTCOME_FIRST_BLURBS to false", () => {
+    process.env.GITHUB_TOKEN = "gh";
+    process.env.ANTHROPIC_API_KEY = "sk";
+    delete process.env.DIGEST_OUTCOME_FIRST_BLURBS;
+    const config = loadConfig({ editionId: "oss", rootDir: tempRoot });
+    expect(config.outcomeFirstBlurbs).toBe(false);
+  });
+
   it("parses DIGEST_ENRICH_COMPRESS when set", () => {
     process.env.GITHUB_TOKEN = "gh";
     process.env.ANTHROPIC_API_KEY = "sk";

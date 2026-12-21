@@ -225,4 +225,6 @@ export interface AppConfig {
   humanizerPolish: boolean;
   /** Caveman-style compression of Firecrawl/HN enrichment before narration. */
   enrichCompress: boolean;
+  /** Jan 2027 Lab: outcome-first What-it-does blurbs + metadata line (off unless env set). */
+  outcomeFirstBlurbs: boolean;
 }

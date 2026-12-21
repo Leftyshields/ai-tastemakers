@@ -53,6 +53,7 @@ const baseConfig: AppConfig = {
   skillsExtraDiscovery: false,
   humanizerPolish: false,
   enrichCompress: false,
+  outcomeFirstBlurbs: false,
 };
 
 beforeEach(() => {

@@ -1,6 +1,22 @@
 import { describe, it, expect } from "vitest";
 import { newRepoHtmlBadge } from "../src/tastemaker/writers/new-badge.js";
-import { renderSafeMarkdown, sanitizeHtml } from "./safe-markdown.js";
+import { renderBriefMarkdown, renderSafeMarkdown, sanitizeHtml } from "./safe-markdown.js";
+
+describe("renderBriefMarkdown", () => {
+  it("renders metadata line on its own paragraph above What it does", () => {
+    const brief = [
+      "3D Modeling · Rust CLI / MCP / WASM",
+      "**What it does:** Generates GLB exports.",
+    ].join("\n");
+    const html = renderBriefMarkdown(brief);
+    expect(html).toContain("3D Modeling");
+    expect(html).toContain("<strong>What it does:</strong>");
+    const metaPos = html.indexOf("3D Modeling");
+    const whatPos = html.indexOf("What it does:");
+    expect(metaPos).toBeGreaterThan(-1);
+    expect(whatPos).toBeGreaterThan(metaPos);
+  });
+});
 
 describe("renderSafeMarkdown", () => {
   it("renders ordinary markdown", () => {

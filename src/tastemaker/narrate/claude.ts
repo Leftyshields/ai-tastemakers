@@ -19,6 +19,8 @@ export interface NarrationOptions {
   structuredContext?: boolean;
   /** Ponytail YAGNI constraints: one integration path, no architecture sprawl. */
   ponytail?: boolean;
+  /** Jan 2027 Lab: verb-first What-it-does + Category · Stack metadata line. */
+  outcomeFirstBlurbs?: boolean;
 }
 
 export interface NarrationResult {
@@ -112,6 +114,24 @@ function editorialRules(options?: NarrationOptions): string[] {
     );
   }
 
+  if (options?.outcomeFirstBlurbs) {
+    rules.push(
+      "",
+      "Outcome-first What it does (strict):",
+      "- Immediately above **What it does:**, output one metadata line only: `Category · Stack / Compat` (about 40-45 characters max).",
+      "- Use one category plus up to three runtimes/platforms from the README only. Use middot (`·`) between category and stack. No em or en dashes.",
+      "- **What it does:** must open with a concrete verb (Action + Object + Payoff). Keep the first clause under 12 words before the first comma or period.",
+      "- Do NOT open with \"[Name] is a…\", \"is an open-source…\", or \"is a skill for…\". No hype words (empowers, seamless, powerful, lightweight).",
+      "- Do NOT trail with \", using…\", \", exposing…\", or \", replacing…\"; split into two short sentences instead.",
+      "- Ground stack/runtimes and facts in README only; invent no runtimes.",
+      "- Keep Ponytail brevity and voice: no \"we\", no em or en dashes.",
+      "",
+      "Example metadata + What it does:",
+      "3D Modeling · Rust CLI / MCP / WASM",
+      "**What it does:** Generates and exports 3D CAD models (GLB, STEP, STL) for AI agents without running Blender. Packs boolean geometry into a 1.7 MB headless binary.",
+    );
+  }
+
   return rules;
 }
 
@@ -123,7 +143,9 @@ export function buildPrompt(repo: ScoredRepo, options?: NarrationOptions): strin
   const parts = [
     ...contextParts,
     "",
-    "Write a brief in English using exactly three labeled sections in this order, each with one to two sentences:",
+    options?.outcomeFirstBlurbs
+      ? "Write a brief in English: one metadata line (Category · Stack / Compat) directly above **What it does:**, then exactly three labeled sections in this order, each with one to two sentences:"
+      : "Write a brief in English using exactly three labeled sections in this order, each with one to two sentences:",
     "",
     "**What it does:** [what this project is]",
     "**Why now:** [why it is relevant this week]",
@@ -152,11 +174,18 @@ export async function narrateRepo(
   const prompt = buildPrompt(repo, options);
   const prompt_chars = prompt.length;
   const started = Date.now();
+  const systemPrompt = options?.outcomeFirstBlurbs
+    ? NARRATION_SYSTEM_PROMPT.replace(
+        "Output only the three labeled sections requested. No footnotes, notes, preambles, or asides.",
+        "Output one optional metadata line (Category · Stack / Compat) immediately above **What it does:**, then only the three labeled sections. No footnotes, notes, other preambles, or asides.",
+      )
+    : NARRATION_SYSTEM_PROMPT;
+
   try {
     const message = await client.messages.create({
       model,
       max_tokens: options?.ponytail ? 350 : 450,
-      system: NARRATION_SYSTEM_PROMPT,
+      system: systemPrompt,
       messages: [{ role: "user", content: prompt }],
     });
     const latency_ms = Date.now() - started;

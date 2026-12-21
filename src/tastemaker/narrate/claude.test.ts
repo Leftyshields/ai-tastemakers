@@ -60,6 +60,19 @@ describe("buildPrompt", () => {
     expect(prompt).toContain("no multi-tool stacks");
   });
 
+  it("adds outcome-first rules when enabled", () => {
+    const prompt = buildPrompt(sampleRepo, { outcomeFirstBlurbs: true, ponytail: true });
+    expect(prompt).toContain("Outcome-first What it does (strict):");
+    expect(prompt).toContain("Category · Stack / Compat");
+    expect(prompt).toContain("concrete verb");
+    expect(prompt).toContain('Do NOT open with "[Name] is a…"');
+  });
+
+  it("omits outcome-first rules when disabled", () => {
+    const prompt = buildPrompt(sampleRepo, { ponytail: true });
+    expect(prompt).not.toContain("Outcome-first What it does");
+  });
+
   it("combines structured context and ponytail rules", () => {
     const prompt = buildPrompt(sampleRepo, {
       structuredContext: true,
