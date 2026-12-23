@@ -2,7 +2,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { describe, it, expect, beforeEach, afterEach } from "vitest";
-import { loadConfig } from "./config.js";
+import { isDigestKeywordDiscoveryEnabled, loadConfig } from "./config.js";
 
 describe("loadConfig", () => {
   const env = process.env;
@@ -72,6 +72,22 @@ describe("loadConfig", () => {
     process.env.DIGEST_SKILLS_EXTRA_DISCOVERY = "1";
     const config = loadConfig({ editionId: "oss", rootDir: tempRoot });
     expect(config.skillsExtraDiscovery).toBe(false);
+  });
+
+  it("defaults DIGEST_KEYWORD_DISCOVERY to off", () => {
+    delete process.env.DIGEST_KEYWORD_DISCOVERY;
+    expect(isDigestKeywordDiscoveryEnabled()).toBe(false);
+    process.env.DIGEST_KEYWORD_DISCOVERY = "";
+    expect(isDigestKeywordDiscoveryEnabled()).toBe(false);
+    process.env.DIGEST_KEYWORD_DISCOVERY = "0";
+    expect(isDigestKeywordDiscoveryEnabled()).toBe(false);
+    process.env.DIGEST_KEYWORD_DISCOVERY = "yes";
+    expect(isDigestKeywordDiscoveryEnabled()).toBe(false);
+  });
+
+  it("enables keyword discovery only when DIGEST_KEYWORD_DISCOVERY=1", () => {
+    process.env.DIGEST_KEYWORD_DISCOVERY = "1";
+    expect(isDigestKeywordDiscoveryEnabled()).toBe(true);
   });
 
   it("allows missing pipeline secrets when requirePipelineSecrets is false", () => {

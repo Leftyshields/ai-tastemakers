@@ -5,6 +5,8 @@ import { discoverCandidates } from "./discover.js";
 import { GitHubClient } from "./client.js";
 import * as searchMod from "./search.js";
 import * as extraMod from "./skills-extra-discovery.js";
+import * as keywordMod from "./keyword-discovery.js";
+import * as configMod from "../config.js";
 
 function baseConfig(overrides: Partial<AppConfig> = {}): AppConfig {
   return {
@@ -59,7 +61,80 @@ const repo = (full_name: string, topics: string[] = []): CandidateRepo => ({
 });
 
 describe("discoverCandidates", () => {
+  it("does not call keyword discovery when DIGEST_KEYWORD_DISCOVERY is off", async () => {
+    vi.spyOn(configMod, "isDigestKeywordDiscoveryEnabled").mockReturnValue(false);
+    vi.spyOn(searchMod, "searchByTopics").mockResolvedValue({
+      candidates: [repo("acme/oss")],
+      succeededTopics: ["llm"],
+      failedTopics: [],
+    });
+    const keywordSpy = vi.spyOn(keywordMod, "searchKeywordDiscovery");
+
+    const client = new GitHubClient("token");
+    await discoverCandidates(
+      client,
+      baseConfig({ editionId: "oss", topics: ["llm"], skillsExtraDiscovery: false }),
+    );
+
+    expect(keywordSpy).not.toHaveBeenCalled();
+    vi.restoreAllMocks();
+  });
+
+  it("merges keyword discovery untagged repos when flag is on", async () => {
+    vi.spyOn(configMod, "isDigestKeywordDiscoveryEnabled").mockReturnValue(true);
+    vi.spyOn(searchMod, "searchByTopics").mockResolvedValue({
+      candidates: [repo("tagged/main", ["llm"])],
+      succeededTopics: ["llm"],
+      failedTopics: [],
+    });
+    vi.spyOn(keywordMod, "searchKeywordDiscovery").mockResolvedValue({
+      candidates: [repo("meta/astryx")],
+      succeededQueries: ['"agent-ready" in:name,description'],
+      failedQueries: [],
+    });
+
+    const client = new GitHubClient("token");
+    const result = await discoverCandidates(
+      client,
+      baseConfig({ editionId: "oss", topics: ["llm"], skillsExtraDiscovery: false }),
+    );
+
+    expect(result.candidates.map((c) => c.full_name).sort()).toEqual([
+      "meta/astryx",
+      "tagged/main",
+    ]);
+    expect(result.keywordDiscovery?.addedUnique).toBe(1);
+    vi.restoreAllMocks();
+  });
+
+  it("continues discovery when keyword search reports a failed query", async () => {
+    vi.spyOn(configMod, "isDigestKeywordDiscoveryEnabled").mockReturnValue(true);
+    vi.spyOn(searchMod, "searchByTopics").mockResolvedValue({
+      candidates: [repo("base/only")],
+      succeededTopics: ["llm"],
+      failedTopics: [],
+    });
+    vi.spyOn(keywordMod, "searchKeywordDiscovery").mockResolvedValue({
+      candidates: [repo("meta/astryx")],
+      succeededQueries: ['"coding agents" in:name,description'],
+      failedQueries: ['"agent-ready" in:name,description'],
+    });
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+    const client = new GitHubClient("token");
+    const result = await discoverCandidates(
+      client,
+      baseConfig({ editionId: "oss", topics: ["llm"], skillsExtraDiscovery: false }),
+    );
+
+    expect(result.candidates).toHaveLength(2);
+    expect(result.keywordDiscovery?.failedQueries).toHaveLength(1);
+    warn.mockRestore();
+    vi.restoreAllMocks();
+  });
+
   it("merges topic and extra discovery for skills when enabled", async () => {
+    vi.spyOn(configMod, "isDigestKeywordDiscoveryEnabled").mockReturnValue(false);
     const topicSpy = vi.spyOn(searchMod, "searchByTopics").mockResolvedValue({
       candidates: [repo("DietrichGebert/ponytail", ["claude-code"])],
       succeededTopics: ["claude-code"],
@@ -87,6 +162,7 @@ describe("discoverCandidates", () => {
   });
 
   it("skips extra discovery for OSS edition", async () => {
+    vi.spyOn(configMod, "isDigestKeywordDiscoveryEnabled").mockReturnValue(false);
     const topicSpy = vi.spyOn(searchMod, "searchByTopics").mockResolvedValue({
       candidates: [repo("acme/oss")],
       succeededTopics: ["llm"],
@@ -107,6 +183,7 @@ describe("discoverCandidates", () => {
   });
 
   it("falls back to topic-only when extra discovery throws", async () => {
+    vi.spyOn(configMod, "isDigestKeywordDiscoveryEnabled").mockReturnValue(false);
     vi.spyOn(searchMod, "searchByTopics").mockResolvedValue({
       candidates: [repo("only/topics")],
       succeededTopics: ["claude-code"],
