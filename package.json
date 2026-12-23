@@ -39,6 +39,9 @@
     "firebase-admin": "14.5.0",
     "resend": "^6.37.0"
   },
+  "overrides": {
+    "postcss-selector-parser": "^6.1.6"
+  },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.4",
     "@tailwindcss/typography": "^0.5.20",
