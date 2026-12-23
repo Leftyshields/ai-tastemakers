@@ -42,6 +42,11 @@ function parseEnvBool(name: string, fallback = false): boolean {
   return raw === "1" || raw.toLowerCase() === "true";
 }
 
+/** Off by default; active only when DIGEST_KEYWORD_DISCOVERY=1. */
+export function isDigestKeywordDiscoveryEnabled(): boolean {
+  return parseEnvBool("DIGEST_KEYWORD_DISCOVERY");
+}
+
 function parseEnvFloat(name: string, fallback: string, min: number, max: number): number {
   const raw = process.env[name]?.trim() || fallback;
   const n = parseFloat(raw);
