@@ -52,6 +52,7 @@ export const EDITIONS: Record<EditionId, EditionDefinition> = {
       "spacex.ai",
       "cursor",
       "grok",
+      "coding-agents",
     ],
     minStarsDefault: 50,
     maxStarsBootstrapDefault: 80_000,

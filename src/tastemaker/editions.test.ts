@@ -43,4 +43,16 @@ describe("edition topic queries", () => {
       expect(EDITIONS.oss.topics).toContain(topic);
     }
   });
+
+  it("includes coding-agents in OSS discovery topics only", () => {
+    expect(EDITIONS.oss.topics).toContain("coding-agents");
+    expect(EDITIONS.skills.topics).not.toContain("coding-agents");
+    expect([...OSS_DISCOVER_TOPIC_CHIPS]).not.toContain("coding-agents");
+  });
+
+  it("does not add harness, design-system, or minimax to OSS topics", () => {
+    for (const topic of ["harness", "design-system", "minimax"] as const) {
+      expect(EDITIONS.oss.topics).not.toContain(topic);
+    }
+  });
 });
