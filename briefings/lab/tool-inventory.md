@@ -1,6 +1,6 @@
 # Tool inventory — digest-featured candidates
 
-_Generated 2026-12-21T01:58:10.588Z from 426 briefing artifact(s)._
+_Generated 2026-12-27T19:41:00.239Z from 442 briefing artifact(s)._
 
 Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by capability and mapped to pipeline roles.
 
@@ -19,61 +19,61 @@ Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by
 
 | Repo | Appearances | Pipeline roles | Capability tags |
 |------|-------------|------------------|-----------------|
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 270 | editorial-quality | agent-skill |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 161 | agent-tooling, context-enrichment, editorial-quality, multi-source-search | agent-skill, mcp, search |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 159 | cross-run-memory | memory |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 271 | editorial-quality | agent-skill |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 162 | cross-run-memory | memory |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 162 | agent-tooling, context-enrichment, editorial-quality, multi-source-search | agent-skill, mcp, search |
+| [morluto/rea](https://github.com/morluto/rea) | 159 | agent-tooling | mcp |
 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 153 | agent-tooling, compaction, editorial-quality, token-optimization | agent-skill, compression, mcp |
-| [morluto/rea](https://github.com/morluto/rea) | 149 | agent-tooling | mcp |
-| [stablyai/orca](https://github.com/stablyai/orca) | 139 | editorial-quality | agent-skill |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 121 | agent-tooling, cross-run-memory, editorial-quality | agent-skill, mcp, memory |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 97 | editorial-quality | agent-skill |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 90 | agent-tooling, editorial-quality | agent-skill, mcp |
+| [stablyai/orca](https://github.com/stablyai/orca) | 147 | editorial-quality | agent-skill |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 122 | agent-tooling, cross-run-memory, editorial-quality | agent-skill, mcp, memory |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 100 | editorial-quality | agent-skill |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 93 | agent-tooling, editorial-quality | agent-skill, mcp |
 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 81 | editorial-quality | agent-skill |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 66 | context-enrichment, multi-source-search | search |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 66 | editorial-quality | agent-skill |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 66 | editorial-quality | agent-skill |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 64 | agent-tooling, editorial-quality | agent-skill, mcp |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 61 | editorial-quality | agent-skill |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 74 | editorial-quality | agent-skill |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 67 | context-enrichment, multi-source-search | search |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 67 | editorial-quality | agent-skill |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 65 | agent-tooling, editorial-quality | agent-skill, mcp |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 64 | editorial-quality | agent-skill |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 62 | editorial-quality | agent-skill |
 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 58 | agent-tooling, cross-run-memory, editorial-quality | agent-skill, mcp, memory |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 57 | editorial-quality | agent-skill |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 49 | agent-tooling, editorial-quality | agent-skill, mcp |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 50 | agent-tooling, editorial-quality | agent-skill, mcp |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 49 | agent-tooling, editorial-quality, usage-measurement | agent-skill, analytics, mcp |
 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 47 | agent-tooling, cross-run-memory | mcp, memory |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 46 | agent-tooling, editorial-quality, usage-measurement | agent-skill, analytics, mcp |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 45 | agent-tooling, context-enrichment, editorial-quality, multi-source-search, usage-measurement | agent-skill, analytics, mcp, search |
 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 43 | agent-tooling | mcp |
-| [blader/humanizer](https://github.com/blader/humanizer) | 39 | editorial-quality | agent-skill |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 39 | agent-tooling, context-enrichment, editorial-quality, multi-source-search, usage-measurement | agent-skill, analytics, mcp, search |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 42 | editorial-quality | agent-skill |
+| [blader/humanizer](https://github.com/blader/humanizer) | 40 | editorial-quality | agent-skill |
 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 36 | experiment-framework | eval |
-| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 35 | editorial-quality | agent-skill |
 
 ## Role matrix
 
 ### agent-tooling
 
-- **Panniantong/Agent-Reach** — 161 appearances (2026-06-07 → 2026-12-17)
+- **Panniantong/Agent-Reach** — 162 appearances (2026-06-07 → 2026-12-25)
+- **morluto/rea** — 159 appearances (2026-10-06 → 2026-12-27)
 - **diegosouzapw/OmniRoute** — 153 appearances (2026-07-01 → 2026-10-20) _(watch)_
-- **morluto/rea** — 149 appearances (2026-10-06 → 2026-12-20)
-- **affaan-m/ECC** — 121 appearances (2026-06-14 → 2026-12-17) _(queued)_
-- **Graphify-Labs/graphify** — 90 appearances (2026-07-08 → 2026-12-11) _(adopted)_
-- **farion1231/cc-switch** — 64 appearances (2026-06-14 → 2026-12-15)
+- **affaan-m/ECC** — 122 appearances (2026-06-14 → 2026-12-21) _(queued)_
+- **Graphify-Labs/graphify** — 93 appearances (2026-07-08 → 2026-12-27) _(adopted)_
+- **farion1231/cc-switch** — 65 appearances (2026-06-14 → 2026-12-24)
 - **DeusData/codebase-memory-mcp** — 58 appearances (2026-06-12 → 2026-10-01)
-- **heygen-com/hyperframes** — 49 appearances (2026-06-08 → 2026-12-20)
+- **heygen-com/hyperframes** — 50 appearances (2026-06-08 → 2026-12-21)
 
 ### compaction
 
 - **diegosouzapw/OmniRoute** — 153 appearances (2026-07-01 → 2026-10-20) _(watch)_
 - **headroomlabs-ai/headroom** — 30 appearances (2026-06-24 → 2026-10-25)
 - **chopratejas/headroom** — 28 appearances (2026-06-07 → 2026-06-21)
-- **hugohe3/ppt-master** — 22 appearances (2026-06-09 → 2026-12-17)
+- **hugohe3/ppt-master** — 23 appearances (2026-06-09 → 2026-12-24)
 - **thedotmack/claude-mem** — 22 appearances (2026-09-18 → 2026-12-06)
 - **TencentCloud/TencentDB-Agent-Memory** — 21 appearances (2026-07-13 → 2026-10-13)
 - **tirth8205/code-review-graph** — 17 appearances (2026-07-20 → 2026-08-02)
-- **mksglu/context-mode** — 13 appearances (2026-06-10 → 2026-12-13)
+- **mksglu/context-mode** — 16 appearances (2026-06-10 → 2026-12-27)
 
 ### context-enrichment
 
-- **Panniantong/Agent-Reach** — 161 appearances (2026-06-07 → 2026-12-17)
-- **firecrawl/firecrawl** — 66 appearances (2026-06-14 → 2026-12-16) _(adopted)_
-- **mvanhorn/last30days-skill** — 39 appearances (2026-06-07 → 2026-12-20)
+- **Panniantong/Agent-Reach** — 162 appearances (2026-06-07 → 2026-12-25)
+- **firecrawl/firecrawl** — 67 appearances (2026-06-14 → 2026-12-23) _(adopted)_
+- **mvanhorn/last30days-skill** — 45 appearances (2026-06-07 → 2026-12-27)
 - **K-Dense-AI/scientific-agent-skills** — 35 appearances (2026-08-28 → 2026-12-03)
 - **D4Vinci/Scrapling** — 32 appearances (2026-06-09 → 2026-12-13)
 - **MadsLorentzen/ai-job-search** — 24 appearances (2026-07-15 → 2026-10-25)
@@ -82,8 +82,8 @@ Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by
 
 ### cross-run-memory
 
-- **NousResearch/hermes-agent** — 159 appearances (2026-06-14 → 2026-12-09) _(queued)_
-- **affaan-m/ECC** — 121 appearances (2026-06-14 → 2026-12-17) _(queued)_
+- **NousResearch/hermes-agent** — 162 appearances (2026-06-14 → 2026-12-27) _(queued)_
+- **affaan-m/ECC** — 122 appearances (2026-06-14 → 2026-12-21) _(queued)_
 - **DeusData/codebase-memory-mcp** — 58 appearances (2026-06-12 → 2026-10-01)
 - **bojieli/ai-agent-book** — 47 appearances (2026-07-18 → 2026-11-22)
 - **chopratejas/headroom** — 28 appearances (2026-06-07 → 2026-06-21)
@@ -93,13 +93,13 @@ Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by
 
 ### editorial-quality
 
-- **DietrichGebert/ponytail** — 270 appearances (2026-06-13 → 2026-12-13) _(adopted)_
-- **Panniantong/Agent-Reach** — 161 appearances (2026-06-07 → 2026-12-17)
+- **DietrichGebert/ponytail** — 271 appearances (2026-06-13 → 2026-12-22) _(adopted)_
+- **Panniantong/Agent-Reach** — 162 appearances (2026-06-07 → 2026-12-25)
 - **diegosouzapw/OmniRoute** — 153 appearances (2026-07-01 → 2026-10-20) _(watch)_
-- **stablyai/orca** — 139 appearances (2026-06-28 → 2026-12-20)
-- **affaan-m/ECC** — 121 appearances (2026-06-14 → 2026-12-17) _(queued)_
-- **Leonxlnx/taste-skill** — 97 appearances (2026-06-07 → 2026-12-11)
-- **Graphify-Labs/graphify** — 90 appearances (2026-07-08 → 2026-12-11) _(adopted)_
+- **stablyai/orca** — 147 appearances (2026-06-28 → 2026-12-27)
+- **affaan-m/ECC** — 122 appearances (2026-06-14 → 2026-12-21) _(queued)_
+- **Leonxlnx/taste-skill** — 100 appearances (2026-06-07 → 2026-12-27)
+- **Graphify-Labs/graphify** — 93 appearances (2026-07-08 → 2026-12-27) _(adopted)_
 - **calesthio/OpenMontage** — 81 appearances (2026-06-24 → 2026-11-08)
 
 ### experiment-framework
@@ -108,16 +108,16 @@ Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by
 - **elder-plinius/CL4R1T4S** — 27 appearances (2026-06-12 → 2026-11-15)
 - **can1357/oh-my-pi** — 23 appearances (2026-06-08 → 2026-11-14)
 - **TauricResearch/TradingAgents** — 19 appearances (2026-08-13 → 2026-12-06)
-- **wrong-nebula/sculta** — 11 appearances (2026-12-09 → 2026-12-20)
+- **wrong-nebula/sculta** — 15 appearances (2026-12-09 → 2026-12-27)
 - **Zackriya-Solutions/meetily** — 9 appearances (2026-08-26 → 2026-09-06)
 - **Jakeschincariol/day-trader-skill** — 6 appearances (2026-10-28 → 2026-11-15)
 - **safishamsi/graphify** — 5 appearances (2026-06-15 → 2026-07-03)
 
 ### multi-source-search
 
-- **Panniantong/Agent-Reach** — 161 appearances (2026-06-07 → 2026-12-17)
-- **firecrawl/firecrawl** — 66 appearances (2026-06-14 → 2026-12-16) _(adopted)_
-- **mvanhorn/last30days-skill** — 39 appearances (2026-06-07 → 2026-12-20)
+- **Panniantong/Agent-Reach** — 162 appearances (2026-06-07 → 2026-12-25)
+- **firecrawl/firecrawl** — 67 appearances (2026-06-14 → 2026-12-23) _(adopted)_
+- **mvanhorn/last30days-skill** — 45 appearances (2026-06-07 → 2026-12-27)
 - **K-Dense-AI/scientific-agent-skills** — 35 appearances (2026-08-28 → 2026-12-03)
 - **D4Vinci/Scrapling** — 32 appearances (2026-06-09 → 2026-12-13)
 - **MadsLorentzen/ai-job-search** — 24 appearances (2026-07-15 → 2026-10-25)
@@ -129,22 +129,22 @@ Repos surfaced repeatedly in daily, weekly, and monthly briefings, classified by
 - **diegosouzapw/OmniRoute** — 153 appearances (2026-07-01 → 2026-10-20) _(watch)_
 - **headroomlabs-ai/headroom** — 30 appearances (2026-06-24 → 2026-10-25)
 - **chopratejas/headroom** — 28 appearances (2026-06-07 → 2026-06-21)
-- **hugohe3/ppt-master** — 22 appearances (2026-06-09 → 2026-12-17)
+- **hugohe3/ppt-master** — 23 appearances (2026-06-09 → 2026-12-24)
 - **thedotmack/claude-mem** — 22 appearances (2026-09-18 → 2026-12-06)
 - **TencentCloud/TencentDB-Agent-Memory** — 21 appearances (2026-07-13 → 2026-10-13)
 - **tirth8205/code-review-graph** — 17 appearances (2026-07-20 → 2026-08-02)
-- **mksglu/context-mode** — 13 appearances (2026-06-10 → 2026-12-13)
+- **mksglu/context-mode** — 16 appearances (2026-06-10 → 2026-12-27)
 
 ### usage-measurement
 
-- **elementalsouls/Claude-BugHunter** — 46 appearances (2026-06-14 → 2026-12-13)
-- **mvanhorn/last30days-skill** — 39 appearances (2026-06-07 → 2026-12-20)
+- **elementalsouls/Claude-BugHunter** — 49 appearances (2026-06-14 → 2026-12-27)
+- **mvanhorn/last30days-skill** — 45 appearances (2026-06-07 → 2026-12-27)
+- **awesome-selfhosted/awesome-selfhosted** — 6 appearances (2026-10-10 → 2026-12-24)
 - **irinabuht12-oss/google-ads-meta-ads-mcp** — 6 appearances (2026-09-30 → 2026-11-22)
-- **awesome-selfhosted/awesome-selfhosted** — 5 appearances (2026-10-10 → 2026-12-09)
+- **mlflow/mlflow** — 3 appearances (2026-12-25 → 2026-12-27)
 - **Observal/Observal** — 3 appearances (2026-09-21 → 2026-09-27)
 - **langwatch/langwatch** — 1 appearances (2026-09-14 → 2026-09-14)
 - **miqdadbadjuber/anti-slop** — 1 appearances (2026-10-01 → 2026-10-01)
-- **semantica-agi/semantica** — 1 appearances (2026-08-20 → 2026-08-20)
 
 ## Operator notes
 

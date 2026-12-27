@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "week_id": "2026-W52",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "days_covered": {
+    "oss": 7,
+    "skills": 7
+  },
+  "stats": {
+    "unique_repos": {
+      "oss": 44,
+      "skills": 46
+    },
+    "total_stars_gained": {
+      "oss": 173572,
+      "skills": 166057
+    },
+    "top_topics": {
+      "oss": [
+        "claude-code",
+        "llm",
+        "mcp",
+        "claude",
+        "ai-agent"
+      ],
+      "skills": [
+        "claude-code",
+        "claude",
+        "agent-skills",
+        "codex",
+        "mcp"
+      ]
+    },
+    "repeat_repos": {
+      "oss": [
+        {
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "walidboulanouar/freefall",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "morluto/rea",
+          "days_appeared": 5
+        },
+        {
+          "full_name": "mvanhorn/last30days-skill",
+          "days_appeared": 5
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "wrong-nebula/sculta",
+          "days_appeared": 3
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "days_appeared": 2
+        }
+      ],
+      "skills": [
+        {
+          "full_name": "stablyai/orca",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "walidboulanouar/freefall",
+          "days_appeared": 7
+        },
+        {
+          "full_name": "Leonxlnx/cinetic",
+          "days_appeared": 6
+        },
+        {
+          "full_name": "morluto/rea",
+          "days_appeared": 4
+        },
+        {
+          "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "days_appeared": 3
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "days_appeared": 3
+        }
+      ]
+    },
+    "cross_edition_overlap": [
+      "0x0funky/agent-sprite-forge",
+      "1jehuang/jcode",
+      "Graphify-Labs/graphify",
+      "Leonxlnx/taste-skill",
+      "NousResearch/hermes-agent",
+      "OpenMontageInc/OpenMontage",
+      "ZhuLinsen/daily_stock_analysis",
+      "addyosmani/agent-skills",
+      "anhao/ai-pose-gallery-zh",
+      "cheaper-inference/OmniRoute",
+      "elementalsouls/Claude-BugHunter",
+      "erkamyaman/rust-anything",
+      "f/prompts.chat",
+      "gamedev-skills/awesome-gamedev-agent-skills",
+      "mksglu/context-mode",
+      "mlflow/mlflow",
+      "morluto/rea",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "pingdotgg/t3code",
+      "walidboulanouar/freefall"
+    ],
+    "ranking_modes": [
+      "delta_7d"
+    ],
+    "standouts": {
+      "oss": [
+        {
+          "full_name": "walidboulanouar/freefall",
+          "total_stars_gained": 137815,
+          "days_appeared": 7,
+          "excerpt": "Freefall is an open-source voice and screen agent for macOS, Windows, and Linux that streams your screen and audio to any model (OpenAI, Anthropic, Gemini, OpenRouter, or a local model) and executes desktop actions while you talk."
+        },
+        {
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "total_stars_gained": 101111,
+          "days_appeared": 7,
+          "excerpt": "DSH Go is a Flutter-based community client for Android, iOS, HarmonyOS, Windows, and Linux that connects to DeepSeek Harness and other coding agents including Claude Code, Codex, and Gemini CLI."
+        },
+        {
+          "full_name": "mvanhorn/last30days-skill",
+          "total_stars_gained": 72107,
+          "days_appeared": 5,
+          "excerpt": "An agent skill that runs parallel searches across Reddit, X, YouTube, TikTok, HN, Polymarket, and 15 or more other sources, scores results by real engagement signals like upvotes, likes, and prediction-market odds, and produces a single synthesized brief."
+        },
+        {
+          "full_name": "morluto/rea",
+          "total_stars_gained": 36519,
+          "days_appeared": 5,
+          "excerpt": "REA is an MCP-based toolkit that lets a coding agent inspect compiled apps, games, and websites locally, returning disassembled functions, module relationships, and captured network requests through reverse-engineering tools like Hopper, Ghidra, and IDA."
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "total_stars_gained": 29380,
+          "days_appeared": 4,
+          "excerpt": "T3 Code is an open-source control plane that runs Claude Code, Codex, and other ACP-compatible coding agents on your machine and exposes them through a single interface across desktop, web, iOS, and Android."
+        }
+      ],
+      "skills": [
+        {
+          "full_name": "walidboulanouar/freefall",
+          "total_stars_gained": 137734,
+          "days_appeared": 7,
+          "excerpt": "Freefall is an open-source voice and screen agent for Mac, Windows, and Linux that streams your screen and voice to any model (OpenAI, Anthropic, Gemini, OpenRouter, or a local model) and takes desktop actions while you are still talking."
+        },
+        {
+          "full_name": "stablyai/orca",
+          "total_stars_gained": 135764,
+          "days_appeared": 7,
+          "excerpt": "Orca is an open-source agent IDE that lets you run a fleet of coding bots (Claude Code, Codex, Grok) across local or remote machines, with Slack, Linear, and GitHub triggers and a mobile app for reviewing agent output on the go."
+        },
+        {
+          "full_name": "Leonxlnx/cinetic",
+          "total_stars_gained": 52663,
+          "days_appeared": 6,
+          "excerpt": "Cinetic Studio is a coding-agent skill that takes a plain text brief and produces a rendered motion design film, covering script, animation, music sync, and editable source code."
+        },
+        {
+          "full_name": "morluto/rea",
+          "total_stars_gained": 28676,
+          "days_appeared": 4,
+          "excerpt": "REA is an MCP-compatible toolkit that lets a coding agent inspect compiled apps, games, and websites locally, returning disassembled functions, module relationships, and captured network requests from tools like Hopper, Ghidra, or IDA."
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "total_stars_gained": 22758,
+          "days_appeared": 3,
+          "excerpt": "T3 Code is an open-source control plane that runs Claude Code, Codex, and other ACP-compatible coding agents (ACP being a standard protocol for agent interoperability) on your machine and exposes them through a single interface across desktop, web, iOS, and Android."
+        }
+      ]
+    }
+  },
+  "narrative": {
+    "executive": "The final week of 2026 made clear that ambient computing, where an AI watches your screen and acts on your behalf, is arriving faster than most roadmaps assumed. Freefall, a cross-platform agent that streams your screen and voice to any AI model and then executes desktop actions, dominated attention across the entire week on both charts. Alongside it, Orca (an IDE for running fleets of coding bots across machines, triggered by Slack or GitHub) and T3 Code (a single control plane for multiple coding agents on any device) signal that teams will soon manage agents the way they manage cloud services today. The reverse-engineering toolkit REA, which lets agents inspect compiled apps and games without source code, is worth watching if your organization ships proprietary software or needs competitive intelligence. The quarter's bet: companies that standardize now on an agent interoperability layer will spend far less retrofitting when the next wave of model releases lands.",
+    "generalist": "The dominant story this week was persistence. Freefall and Orca each appeared every single day of the week in their respective charts, suggesting genuine ongoing adoption rather than a single viral moment. Freefall gives any desktop user a voice-and-screen agent that works with OpenAI, Anthropic, Gemini, local models, or OpenRouter, and can take actions while you are still talking. Orca approaches the same space from an enterprise angle, letting you orchestrate a fleet of coding agents (Claude Code, Codex, Grok) with triggers wired into Slack, Linear, and GitHub, plus a mobile review interface.\n\nTwo other projects rounded out the builder story. The last30days-skill repo is a parallel-search agent skill that pulls signals from Reddit, X, YouTube, HN, Polymarket, and more than a dozen other sources, scores them by real engagement metrics, and collapses them into one brief. That kind of multi-source synthesis is becoming a standard building block for research agents. REA, meanwhile, tackles a gap that most agent toolkits ignore: understanding compiled code without source. It wraps Hopper, Ghidra, and IDA behind an MCP interface so a coding agent can disassemble functions, map module relationships, and capture live network traffic from any binary, which opens serious possibilities for security work and competitive analysis. T3 Code and the Cinetic motion-design skill also held strong across multiple days, suggesting that unified agent control planes and creative-output skills are both maturing quickly.",
+    "statistician": "Star counts this week are heavily skewed by Freefall, which alone accounts for the majority of total stars gained across both the OSS and skills editions, so aggregate totals flatter the week more than the median project warrants. The seven-day streaks for Freefall and Orca (and Stablyai's Orca on the skills side) are the most reliable signal here, since appearing every day of a holiday week requires consistent inbound traffic rather than a single news spike. Repos that showed up only two or three days should be treated as interesting rather than confirmed breakouts."
+  },
+  "email": {
+    "verdict": "One repo swallowed the week whole, and what filled the gap afterward tells you exactly where tooling attention is going right now.",
+    "body": "[Freefall](https://github.com/walidboulanouar/freefall), an open-source agent that streams your screen and audio to any model and executes desktop actions while you talk, topped AI Tastemakers every single day from Monday through Thursday. It also held the top spot on Skill Tastemakers (the daily list of skills you install on an agent) for the full seven days. That kind of dominance is rare, and it happened over a holiday week, which made it harder to dismiss as a Monday spike.\n\nThe attention made sense on first glance, then more sense on second. Freefall works across macOS, Windows, and Linux, routes to OpenAI, Anthropic, Gemini, or a local model, and costs nothing to run. That combination removed most of the usual friction points at once.\n\nWhat came up behind it was interesting. [Orca](https://github.com/stablyai/orca), an IDE that lets you run a fleet of coding bots across local or remote machines and review their output from a mobile app, held the Skill Tastemakers top spot for the final three days of the week. [T3 Code](https://github.com/pingdotgg/t3code), a control plane that runs Claude Code, Codex, and other compatible coding agents through a single interface, stayed on both lists for days. [REA](https://github.com/morluto/rea), a toolkit that lets an agent inspect compiled apps it has no source code for, held five days on AI Tastemakers.\n\nThe pattern: attention this week concentrated almost entirely on managing and running agents, not building them. Orchestration is where engineers are spending their curiosity right now, and that suggests the building layer feels settled enough that the running layer is the next problem worth solving."
+  },
+  "generated_at": "2026-12-27T19:40:28.463Z"
+}
