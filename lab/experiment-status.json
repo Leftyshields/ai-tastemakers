@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T10:18:49.451Z",
+  "generated_at": "2026-12-29T18:12:06.196Z",
   "project_id": "489599",
   "posthog_host": "https://us.posthog.com",
   "skipped": false,
@@ -152,7 +152,7 @@
     },
     "EXP-20260913-rank-bootstrap-skills": {
       "metric_posthog": "event:repo_click?section=skills",
-      "metric_current": 2,
+      "metric_current": 7,
       "metric_daily": [
         {
           "date": "2026-12-24",
@@ -161,9 +161,13 @@
         {
           "date": "2026-12-27",
           "value": 2
+        },
+        {
+          "date": "2026-12-29",
+          "value": 7
         }
       ],
-      "metric_window_sum": 3,
+      "metric_window_sum": 10,
       "metric_fetch_error": null
     }
   }
