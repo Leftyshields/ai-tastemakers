@@ -135,12 +135,23 @@ export function buildGenericOutboundGoUrl(
   return `${goBase(siteBaseUrl)}${params.toString()}`;
 }
 
+function isJinaReaderProxyUrl(href: string): boolean {
+  try {
+    const host = new URL(decodeBasicEntities(href.trim())).hostname.toLowerCase();
+    return host === "r.jina.ai" || host === "www.r.jina.ai";
+  } catch {
+    return false;
+  }
+}
+
 export function resolveTrackedHref(rawHref: string, ctx: OutboundRewriteContext): string | null {
   const href = decodeBasicEntities(rawHref.trim());
   if (!href || isUnsubscribeHref(href) || isSameSiteHref(href, ctx.siteBaseUrl)) {
     return null;
   }
   if (isAlreadyTrackedGoHref(href)) return null;
+  // Reader-proxy URLs are fetch helpers, not destinations we should put in email.
+  if (isJinaReaderProxyUrl(href)) return null;
 
   const repo = repoFromGithubUrl(href);
   if (repo && resolveAllowlistedGithubUrl(repo, ctx.githubAllowlist)) {
@@ -184,10 +195,12 @@ export function rewriteOutboundLinksInHtml(html: string, ctx: OutboundRewriteCon
 }
 
 const PLAIN_URL_RE = /https?:\/\/[^\s<>"')\]]+/g;
+/** Trailing markdown or sentence punctuation, including backticks around inline code URLs. */
+const TRAILING_URL_PUNCT_RE = /[.,;:!?)"'`]+$/;
 
 export function rewriteOutboundLinksInPlainText(text: string, ctx: OutboundRewriteContext): string {
   return text.replace(PLAIN_URL_RE, (url) => {
-    const trimmed = url.replace(/[.,;:!?)]+$/, "");
+    const trimmed = url.replace(TRAILING_URL_PUNCT_RE, "");
     const suffix = url.slice(trimmed.length);
     const tracked = resolveTrackedHref(trimmed, ctx);
     return tracked ? tracked + suffix : url;
